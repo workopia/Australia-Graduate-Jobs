@@ -14113,4 +14113,9 @@
 <tr><td>BOUYGUES CONSTRUCTION IT SNC</td><td>Executive Assistant</td><td>Australia</td><td>2026-11-29</td></tr>
 <tr><td>Central Australian Aboriginal Congress</td><td>Headspace Administrative Coordinator</td><td>Alice Springs</td><td>2026-11-29</td></tr>
 <tr><td>Transgrid</td><td>Program Coordinator</td><td>Sydney</td><td>2026-11-29</td></tr>
+<tr><td>cbcity.nsw.gov.au</td><td>Graduate Environmental Compliance & Protection Officer</td><td>Sydney</td><td>2026-11-30</td></tr>
+<tr><td>Ramsay Health Care</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-11-30</td></tr>
+<tr><td>The Royal Children’s Hospital Melbourne</td><td>Physiotherapist - Chronic Pain (grade 2)</td><td>Melbourne</td><td>2026-11-30</td></tr>
+<tr><td>St Vincent’s Hospital Melbourne</td><td>Registered Nurse (fixed Term)</td><td>Brisbane</td><td>2026-11-30</td></tr>
+<tr><td>Bullivants</td><td>Field Service Technician - Port Headland</td><td>Port Hedland</td><td>2026-11-30</td></tr>
 </table>

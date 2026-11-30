@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-29",
- "count": 685,
+ "asOf": "2026-11-30",
+ "count": 684,
  "jobs": {
   "d0cb4b0a679fb9b96c130a3fcc5b5fc4": {
    "id": "d0cb4b0a679fb9b96c130a3fcc5b5fc4",
@@ -1688,12 +1688,6 @@
    "role": "Graduate Accountant",
    "location": "Sydney"
   },
-  "d223ff5d7ba1547363f38fc53364a15b": {
-   "id": "d223ff5d7ba1547363f38fc53364a15b",
-   "company": "cbcity.nsw.gov.au",
-   "role": "Graduate Environmental Compliance & Protection Officer",
-   "location": "Sydney"
-  },
   "3f99c5bd7b60334b143b381ae7fa9f93": {
    "id": "3f99c5bd7b60334b143b381ae7fa9f93",
    "company": "Red Lion Advisory",
@@ -2198,6 +2192,18 @@
    "role": "Registered Nurse- Anaesthetic + PACU",
    "location": "Broken Hill"
   },
+  "03fcccd473da30c096f4e38fe379b601": {
+   "id": "03fcccd473da30c096f4e38fe379b601",
+   "company": "Queensland Health",
+   "role": "Registered Nurse - Paediatrics",
+   "location": "Brisbane"
+  },
+  "2cf68cf588b2a41aad3820109b2777a3": {
+   "id": "2cf68cf588b2a41aad3820109b2777a3",
+   "company": "Queensland Academy of Sport",
+   "role": "Sports Physiotherapist (rowing & Para Unit) , Queensland Academy Of Sport",
+   "location": "Brisbane"
+  },
   "117676e104cc98e0c4cbea3a080c4f79": {
    "id": "117676e104cc98e0c4cbea3a080c4f79",
    "company": "NSW Health",
@@ -2323,6 +2329,12 @@
    "company": "NSW Health",
    "role": "Registered Nurse - Neurosciences",
    "location": "Sydney"
+  },
+  "d09968978fd31e99a91ebcabd27fd2d6": {
+   "id": "d09968978fd31e99a91ebcabd27fd2d6",
+   "company": "genU",
+   "role": "Support Worker",
+   "location": "Melbourne"
   },
   "8a369d4b3dc727bdd0bf3ab087a7364b": {
    "id": "8a369d4b3dc727bdd0bf3ab087a7364b",
@@ -2654,23 +2666,11 @@
    "role": "Registered Nurse - Casual Pool",
    "location": "Urraween"
   },
-  "8ea86c8503cd5f1ea0bba3d36a178c3b": {
-   "id": "8ea86c8503cd5f1ea0bba3d36a178c3b",
-   "company": "Ramsay Health Care",
-   "role": "Registered Nurse",
-   "location": "Melbourne"
-  },
-  "37462b15f1cc5290e875365fd406374d": {
-   "id": "37462b15f1cc5290e875365fd406374d",
-   "company": "The Royal Children’s Hospital Melbourne",
-   "role": "Physiotherapist - Chronic Pain (grade 2)",
-   "location": "Melbourne"
-  },
-  "8436e79d6d2ab51c13bd9daef8033177": {
-   "id": "8436e79d6d2ab51c13bd9daef8033177",
-   "company": "St Vincent’s Hospital Melbourne",
-   "role": "Registered Nurse (fixed Term)",
-   "location": "Brisbane"
+  "fac4f8ea5bc053289633117f6c5b2fa0": {
+   "id": "fac4f8ea5bc053289633117f6c5b2fa0",
+   "company": "Nutrien Ltd",
+   "role": "Casual Field Technician - Central & Southern Nsw",
+   "location": "Australia"
   },
   "244b2ab8698d99f65460303c0e96b863": {
    "id": "244b2ab8698d99f65460303c0e96b863",
@@ -3145,12 +3145,6 @@
    "company": "Energy Developments",
    "role": "Operator Electrical Hv",
    "location": "Jabiru"
-  },
-  "ed60e4be68e4063ca72255250708f35c": {
-   "id": "ed60e4be68e4063ca72255250708f35c",
-   "company": "Bullivants",
-   "role": "Field Service Technician - Port Headland",
-   "location": "Port Hedland"
   },
   "09b706d8e18468b9eeaa502570039011": {
    "id": "09b706d8e18468b9eeaa502570039011",
