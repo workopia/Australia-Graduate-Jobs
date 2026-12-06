@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "count": 684,
  "jobs": {
+  "be7843db7e9534120366a68131d1e41b": {
+   "id": "be7843db7e9534120366a68131d1e41b",
+   "company": "Park Hyatt Melbourne",
+   "role": "Stage : Restauration",
+   "location": "Melbourne"
+  },
   "ba6e460873db446d0fdfd86d21546c25": {
    "id": "ba6e460873db446d0fdfd86d21546c25",
    "company": "Bay To Gulf Chapter Of The Apa",
@@ -150,12 +156,6 @@
    "id": "e15afe40c2745736b04f5f51167a2483",
    "company": "Park Hyatt Melbourne",
    "role": "Stage : Room Service",
-   "location": "Melbourne"
-  },
-  "31c4dc6a6c51ce77c8b21e46d4513c28": {
-   "id": "31c4dc6a6c51ce77c8b21e46d4513c28",
-   "company": "Park Hyatt Melbourne",
-   "role": "Stage : Restauration",
    "location": "Melbourne"
   },
   "6c00233c2ac10deb0033c38be6fbcc0f": {
@@ -547,6 +547,12 @@
    "company": "DXC Technology Australia & New Zealand",
    "role": "2027 Graduate - Ai & Innovation Full Stack Engineer",
    "location": "Melbourne"
+  },
+  "668a09a1d1e81e9ca32fa20696a7053c": {
+   "id": "668a09a1d1e81e9ca32fa20696a7053c",
+   "company": "Cushman & Wakefield",
+   "role": "Technology Support & Administration",
+   "location": "Canberra +2"
   },
   "c1f73454af22d51e32dbfa88159572e3": {
    "id": "c1f73454af22d51e32dbfa88159572e3",
@@ -1022,11 +1028,11 @@
    "role": "Technical Support Officer",
    "location": "Morwell"
   },
-  "15ab26e1dd84b4349a2c39c11b85ab94": {
-   "id": "15ab26e1dd84b4349a2c39c11b85ab94",
-   "company": "PPD (Thermo Fisher) UK",
-   "role": "Production Support Specialist",
-   "location": "Sydney"
+  "ea342ee730f7af81a5775218d0848c3d": {
+   "id": "ea342ee730f7af81a5775218d0848c3d",
+   "company": "Siemens AG",
+   "role": "Werkstudent:in Ai Solutions & Automation",
+   "location": "Vienna - Wien +1"
   },
   "7a369ec6d2d7b0ed4f57e6116ff0921e": {
    "id": "7a369ec6d2d7b0ed4f57e6116ff0921e",
@@ -1069,6 +1075,12 @@
    "company": "Transit Systems NSW",
    "role": "Graduate Performance Analyst",
    "location": "Hoxton Park"
+  },
+  "9ba04c97a0c2e88509f85454a4e6e153": {
+   "id": "9ba04c97a0c2e88509f85454a4e6e153",
+   "company": "CommBank",
+   "role": "Data Scientist",
+   "location": "Sydney Cbd Area"
   },
   "18a04370238668947295423e3426b3aa": {
    "id": "18a04370238668947295423e3426b3aa",
@@ -1544,12 +1556,6 @@
    "role": "Data Analyst, Hill's Anz",
    "location": "Sydney"
   },
-  "aea9033bdfba6cf4321e0b5e3bb81a9e": {
-   "id": "aea9033bdfba6cf4321e0b5e3bb81a9e",
-   "company": "Jobgether",
-   "role": "Ai Automation Specialist For Podcast Production (longform, Shorts, Social Media)",
-   "location": "Australia"
-  },
   "3711491924809463eb6f30636707c568": {
    "id": "3711491924809463eb6f30636707c568",
    "company": "Cummins",
@@ -1682,12 +1688,6 @@
    "role": "Graduate Accountant",
    "location": "Melbourne"
   },
-  "e5e0ff57798d72faaa9183ac04440453": {
-   "id": "e5e0ff57798d72faaa9183ac04440453",
-   "company": "Athena Home Loans",
-   "role": "Graduate Accountant",
-   "location": "Sydney"
-  },
   "3f99c5bd7b60334b143b381ae7fa9f93": {
    "id": "3f99c5bd7b60334b143b381ae7fa9f93",
    "company": "Red Lion Advisory",
@@ -1706,17 +1706,35 @@
    "role": "Graduate/Associate Business Transformation Consultant-Enterprise Strategy",
    "location": "Sydney"
   },
+  "0fa5cec321533d19921141c7d8942402": {
+   "id": "0fa5cec321533d19921141c7d8942402",
+   "company": "Hyatt Hotels Corporation",
+   "role": "Income Auditor",
+   "location": "Melbourne"
+  },
+  "3c4d5e3134e6543031ad596d753edb2a": {
+   "id": "3c4d5e3134e6543031ad596d753edb2a",
+   "company": "IKEA",
+   "role": "Logistics Operations Analyst",
+   "location": "Tempe +1"
+  },
+  "d39d004028bcc80d2b2f038dd702562c": {
+   "id": "d39d004028bcc80d2b2f038dd702562c",
+   "company": "Ulton",
+   "role": "Intermediate Accountant (business Services) - Fraser Coast",
+   "location": "Fraser Coast"
+  },
+  "ea75a11ffc57d74ce2b481450901372b": {
+   "id": "ea75a11ffc57d74ce2b481450901372b",
+   "company": "Ulton",
+   "role": "Intermediate Accountant (business Services) - Brisbane",
+   "location": "Brisbane"
+  },
   "bd70eaf2419bacfbd9974dd85e257d3e": {
    "id": "bd70eaf2419bacfbd9974dd85e257d3e",
    "company": "Sarah Group",
    "role": "Esg & Compliance Analyst",
    "location": "Eastwood +1"
-  },
-  "0fa5cec321533d19921141c7d8942402": {
-   "id": "0fa5cec321533d19921141c7d8942402",
-   "company": "Park Hyatt Melbourne",
-   "role": "Income Auditor",
-   "location": "Melbourne"
   },
   "14984077dfb6d5f5e13aefe55ffb5261": {
    "id": "14984077dfb6d5f5e13aefe55ffb5261",
@@ -1748,11 +1766,29 @@
    "role": "Financial Planning Analyst",
    "location": "Melbourne"
   },
+  "d43e8a70e6e007ed09d3d21cc37a8495": {
+   "id": "d43e8a70e6e007ed09d3d21cc37a8495",
+   "company": "Findex",
+   "role": "Business Advisory Accountants",
+   "location": "Sydney"
+  },
   "4f9488f5e594ba9d88e28b06e8d788c6": {
    "id": "4f9488f5e594ba9d88e28b06e8d788c6",
    "company": "FourQuarters Recruitment",
    "role": "Risk And Aml Analyst",
    "location": "Australia"
+  },
+  "5de89d9cef6376e14c4307222a4e0afd": {
+   "id": "5de89d9cef6376e14c4307222a4e0afd",
+   "company": "WTW (Willis Towers Watson)",
+   "role": "Business Analyst, Propel",
+   "location": "Sydney"
+  },
+  "12b3883f54e6a4e658dce2c04c3c702c": {
+   "id": "12b3883f54e6a4e658dce2c04c3c702c",
+   "company": "Willis Towers Watson",
+   "role": "Business Analyst, Propel",
+   "location": "Sydney"
   },
   "7f2f4ab81b44bf67c27bf1beedab6510": {
    "id": "7f2f4ab81b44bf67c27bf1beedab6510",
@@ -2150,47 +2186,113 @@
    "role": "Improvement Analyst",
    "location": "Brisbane"
   },
-  "747d1ae9d34637ecf6089ca4d131ba49": {
-   "id": "747d1ae9d34637ecf6089ca4d131ba49",
-   "company": "Pepper Money",
-   "role": "Compliance Officer (aml)",
-   "location": "Sydney"
-  },
-  "3f8b9bd34a9df2e4b7b57eb4c8f68b55": {
-   "id": "3f8b9bd34a9df2e4b7b57eb4c8f68b55",
-   "company": "The Apex Group",
-   "role": "Complaince Officer",
-   "location": "Sydney"
-  },
-  "6fd130d4a86dd4ac1809e8cabe5a19c4": {
-   "id": "6fd130d4a86dd4ac1809e8cabe5a19c4",
-   "company": "Monash University",
-   "role": "Business Analysis And Improvement Officer",
-   "location": "Melbourne"
-  },
-  "a7ce2756f8ecdb943efe00c57bee50a0": {
-   "id": "a7ce2756f8ecdb943efe00c57bee50a0",
-   "company": "EPA",
-   "role": "Audit Officer",
-   "location": "Melbourne"
-  },
-  "3b2e77756482e726229c3df7d4f66ace": {
-   "id": "3b2e77756482e726229c3df7d4f66ace",
-   "company": "Toll Holdings Limited",
-   "role": "Compliance Officer",
-   "location": "Karratha"
-  },
-  "5a827d10f2e366a622366692b9956a23": {
-   "id": "5a827d10f2e366a622366692b9956a23",
-   "company": "Iluka Resources",
-   "role": "Business Analyst",
-   "location": "Perth +1"
-  },
   "1f7da15a988efbc2909672a58bde34c1": {
    "id": "1f7da15a988efbc2909672a58bde34c1",
    "company": "Careers Connections",
    "role": "Registered Nurse- Anaesthetic + PACU",
    "location": "Broken Hill"
+  },
+  "bca53ea6d57393874f99a09c4f08ca7c": {
+   "id": "bca53ea6d57393874f99a09c4f08ca7c",
+   "company": "University of Technology Sydney",
+   "role": "Postdoctoral Research Associate (spatial Ecology)",
+   "location": "Sydney"
+  },
+  "151f7129dee9269ba51659d73099f306": {
+   "id": "151f7129dee9269ba51659d73099f306",
+   "company": "Eastern Health",
+   "role": "Pharmacy Technician",
+   "location": "Melbourne"
+  },
+  "c7b0620364edef71f85ab058799164cd": {
+   "id": "c7b0620364edef71f85ab058799164cd",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Paediatrics - Eurobodalla",
+   "location": "Moruya +1"
+  },
+  "8118abe22623d4f9e35de90f8efe0b7a": {
+   "id": "8118abe22623d4f9e35de90f8efe0b7a",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Hospital In The Home",
+   "location": "Broken Hill"
+  },
+  "54d3b594d7c22eb5ba9df01f60ded824": {
+   "id": "54d3b594d7c22eb5ba9df01f60ded824",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Surgical Ward - Acacia",
+   "location": "Campsie"
+  },
+  "6112890af6e0ad552aaa9643cee82334": {
+   "id": "6112890af6e0ad552aaa9643cee82334",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Integrated Care",
+   "location": "Lawson"
+  },
+  "198d2fd0dc7260ec2d854ae9fe458264": {
+   "id": "198d2fd0dc7260ec2d854ae9fe458264",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Kirketon Road Centre",
+   "location": "Darlinghurst +1"
+  },
+  "541fa31e84436065be56af39ee26170d": {
+   "id": "541fa31e84436065be56af39ee26170d",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Transition To Perioperative Practice",
+   "location": "Dubbo"
+  },
+  "d8ba6e751ec7c024591a0da58aafcdad": {
+   "id": "d8ba6e751ec7c024591a0da58aafcdad",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Emergency Department - Eurobodalla",
+   "location": "Moruya +1"
+  },
+  "c460787226c50493ecce83d5b185038a": {
+   "id": "c460787226c50493ecce83d5b185038a",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Casual Pool",
+   "location": "Sydney"
+  },
+  "bfa08337c666b488699ad0bc1301930a": {
+   "id": "bfa08337c666b488699ad0bc1301930a",
+   "company": "WA Government Jobs",
+   "role": "Registered Nurse - Hospice Services",
+   "location": "Perth Metropolitan"
+  },
+  "dacc8a11089446e92acb6dd584ddd484": {
+   "id": "dacc8a11089446e92acb6dd584ddd484",
+   "company": "Estia Health",
+   "role": "Registered Nurse",
+   "location": "Carindale +1"
+  },
+  "90cb4b386821f619f9e4b23e33a5f0bd": {
+   "id": "90cb4b386821f619f9e4b23e33a5f0bd",
+   "company": "Queensland Health",
+   "role": "Registered Nurse (mental Health) (hervey Bay And Maryborough)",
+   "location": "Hervey Bay +1"
+  },
+  "26c48dd469798cecd8382550820d793e": {
+   "id": "26c48dd469798cecd8382550820d793e",
+   "company": "Queensland Health",
+   "role": "Registered Nurse - Clinical Research",
+   "location": "Maroochydore"
+  },
+  "3d35822a0c73c7269ac58f7f0a961a26": {
+   "id": "3d35822a0c73c7269ac58f7f0a961a26",
+   "company": "Queensland Health",
+   "role": "Registered Nurse",
+   "location": "Brisbane +1"
+  },
+  "bb43d6e10213eb46fdceebfd823d40a8": {
+   "id": "bb43d6e10213eb46fdceebfd823d40a8",
+   "company": "BlueCare",
+   "role": "Registered Nurse",
+   "location": "Carina"
+  },
+  "b17a40745b658c9bc146a7b95ce1abf1": {
+   "id": "b17a40745b658c9bc146a7b95ce1abf1",
+   "company": "East Grampians Health Service",
+   "role": "Registered Nurse – Willaura Health Care",
+   "location": "Ararat"
   },
   "71815efdfbdfbc95ac2a82f4d7841b08": {
    "id": "71815efdfbdfbc95ac2a82f4d7841b08",
@@ -2209,6 +2311,12 @@
    "company": "UPA Aged Care Solutions",
    "role": "Registered Nurse - Murray Home Care",
    "location": "Albury"
+  },
+  "35ae581e772398213df00bae50e21bcc": {
+   "id": "35ae581e772398213df00bae50e21bcc",
+   "company": "North Memorial Health",
+   "role": "Registered Nurse: Emergency Care Center",
+   "location": "Maple Grove"
   },
   "c8b85ec40215b1c9fc115e8054ac26b3": {
    "id": "c8b85ec40215b1c9fc115e8054ac26b3",
@@ -2336,12 +2444,6 @@
    "role": "Bpt1",
    "location": "Melbourne"
   },
-  "378adf9d5273b7d4539a7484045228b7": {
-   "id": "378adf9d5273b7d4539a7484045228b7",
-   "company": "BlueCare",
-   "role": "Registered Nurse",
-   "location": "Carbrook"
-  },
   "787e59a1e2561cfcfba7940742771ee9": {
    "id": "787e59a1e2561cfcfba7940742771ee9",
    "company": "BlueCare",
@@ -2365,12 +2467,6 @@
    "company": "VMCH",
    "role": "Personal Care Assistant",
    "location": "Melbourne"
-  },
-  "4074291d2f8ba2f56814e5f1681249f6": {
-   "id": "4074291d2f8ba2f56814e5f1681249f6",
-   "company": "Queensland Health",
-   "role": "Registered Nurse",
-   "location": "Brisbane"
   },
   "029fc1575cce3d82dd595ce480bb697d": {
    "id": "029fc1575cce3d82dd595ce480bb697d",
@@ -2454,12 +2550,6 @@
    "id": "18f0ed68e151ac8eefd983eb25094130",
    "company": "Roshana Care Group",
    "role": "Registered Nurse (rn) / Lysterfield Vic",
-   "location": "Melbourne"
-  },
-  "ec2e7994f118ee88b783d628fabab879": {
-   "id": "ec2e7994f118ee88b783d628fabab879",
-   "company": "Eastern Health",
-   "role": "Pharmacy Technician",
    "location": "Melbourne"
   },
   "620285b853fd54dc2a09acf844e131a7": {
@@ -2576,95 +2666,41 @@
    "role": "Physiotherapist Grade 2 - Monash Children's",
    "location": "Melbourne"
   },
-  "da30c79a1d9943443f5e702a5311fd00": {
-   "id": "da30c79a1d9943443f5e702a5311fd00",
-   "company": "SVHA",
-   "role": "Registered Nurse - Medical & Surgical Ward",
-   "location": "Melbourne"
+  "fc24d7874ba1ac6bcabc487bd240b9e5": {
+   "id": "fc24d7874ba1ac6bcabc487bd240b9e5",
+   "company": "EssilorLuxottica SA",
+   "role": "Automation Technician",
+   "location": "Sedico"
   },
-  "e637cbe82ed5a538853afe9d9a3b703a": {
-   "id": "e637cbe82ed5a538853afe9d9a3b703a",
-   "company": "SVHA",
-   "role": "Registered Nurse",
+  "0687357d315eb71976e209d147e72fc0": {
+   "id": "0687357d315eb71976e209d147e72fc0",
+   "company": "Rio Tinto",
+   "role": "Mechanical Maintainer - Fixed Plant – Part Time Job Share",
+   "location": "Gudai"
+  },
+  "93d881b1d7684291b5413b3d9a1784aa": {
+   "id": "93d881b1d7684291b5413b3d9a1784aa",
+   "company": "Elysium Hotel",
+   "role": "Handyperson / Maintenance Technician",
+   "location": "Engineering • Manly"
+  },
+  "a1e13ffb742eed6bcce475864dd5ce77": {
+   "id": "a1e13ffb742eed6bcce475864dd5ce77",
+   "company": "Aggreko",
+   "role": "Service Technician Electrical",
+   "location": "Townsville"
+  },
+  "f80d68348cd1f790c34307b05fda1c19": {
+   "id": "f80d68348cd1f790c34307b05fda1c19",
+   "company": "Rockwell Automation",
+   "role": "Engineer In Training – Field Service (perth, Wa)",
+   "location": "Perth"
+  },
+  "2bdd0fa1e57cda3ebc1c884533d308b9": {
+   "id": "2bdd0fa1e57cda3ebc1c884533d308b9",
+   "company": "Rockwell Automation",
+   "role": "Engineer In Training - Field Service",
    "location": "Sydney"
-  },
-  "2aebbb9ca3c2d00190a924fd4f8e136c": {
-   "id": "2aebbb9ca3c2d00190a924fd4f8e136c",
-   "company": "VMCH",
-   "role": "Registered Nurse",
-   "location": "Melbourne"
-  },
-  "349138908a55d15abeec490392c4a362": {
-   "id": "349138908a55d15abeec490392c4a362",
-   "company": "Southern Cross Care QLD",
-   "role": "Registered Nurses - Allora",
-   "location": "Australia"
-  },
-  "bc9248a916b90abaff623796c3c05efd": {
-   "id": "bc9248a916b90abaff623796c3c05efd",
-   "company": "Southern Cross Care Queensland",
-   "role": "Registered Nurse - Murgon",
-   "location": "Murgon"
-  },
-  "ff4d76162db3fd7466e35dd6643562ce": {
-   "id": "ff4d76162db3fd7466e35dd6643562ce",
-   "company": "Southern Cross Care Queensland",
-   "role": "Clinical Funding Officer/nurse - Mildura",
-   "location": "Mildura"
-  },
-  "44b6d69061d3c10bd8a4cc466f3337e5": {
-   "id": "44b6d69061d3c10bd8a4cc466f3337e5",
-   "company": "Southern Cross Care QLD",
-   "role": "Registered Nurse - Mildura",
-   "location": "Mildura"
-  },
-  "f62729d52bd896b9e9b73576b6a6434e": {
-   "id": "f62729d52bd896b9e9b73576b6a6434e",
-   "company": "Southern Cross Care Queensland",
-   "role": "Registered Nurses - Broken Hill",
-   "location": "Broken Hill +2"
-  },
-  "06ea62c9937240ffd91332a88300fe82": {
-   "id": "06ea62c9937240ffd91332a88300fe82",
-   "company": "Henderson Healthcare",
-   "role": "Registered Nurse Casual Pool",
-   "location": "Brisbane"
-  },
-  "2969cddb795071a2441fe39d530161bf": {
-   "id": "2969cddb795071a2441fe39d530161bf",
-   "company": "VU Online",
-   "role": "Tafe Sessional - Nursing",
-   "location": "Melbourne"
-  },
-  "bf4bce7179b28ccc663d4b5fb6db75d3": {
-   "id": "bf4bce7179b28ccc663d4b5fb6db75d3",
-   "company": "University of Technology Sydney",
-   "role": "Lecturer, Physiotherapy",
-   "location": "Sydney"
-  },
-  "20af1f4926f62de807adf04adc5b8110": {
-   "id": "20af1f4926f62de807adf04adc5b8110",
-   "company": "University of Technology Sydney",
-   "role": "Postdoctoral Research Associate In Computational Vibroacoustics",
-   "location": "Sydney"
-  },
-  "ce84f5a5fbea064ff35a8feb37ec6460": {
-   "id": "ce84f5a5fbea064ff35a8feb37ec6460",
-   "company": "University of Technology Sydney",
-   "role": "Postdoctoral Research Associate – Mathquest",
-   "location": "Sydney"
-  },
-  "9ecec71cda7d9c977f4709cd0e8ec4f8": {
-   "id": "9ecec71cda7d9c977f4709cd0e8ec4f8",
-   "company": "Queensland Health",
-   "role": "Registered Nurse - Student Midwife",
-   "location": "Toowoomba"
-  },
-  "f265017b1b8ffbd548ca46ad5bc34e2a": {
-   "id": "f265017b1b8ffbd548ca46ad5bc34e2a",
-   "company": "Queensland Health",
-   "role": "Registered Nurse - Nursing Pool",
-   "location": "Brisbane +1"
   },
   "117f99cab9bfe19a939ac96dfe0dcfcf": {
    "id": "117f99cab9bfe19a939ac96dfe0dcfcf",
@@ -3110,41 +3146,11 @@
    "role": "Wind Farm Field Service Technician - Boco Rock Nsw",
    "location": "Nimmitabel"
   },
-  "69ae358d2300f0e76ff69e02de61228d": {
-   "id": "69ae358d2300f0e76ff69e02de61228d",
-   "company": "Stryker",
-   "role": "Field Service Engineer",
+  "4fff27d1c7eb14f85dafef5a129531d2": {
+   "id": "4fff27d1c7eb14f85dafef5a129531d2",
+   "company": "Hanes Australasia",
+   "role": "Casual Sales Assistant / Bonds / Airport West",
    "location": "Melbourne"
-  },
-  "45cfe1eb4a30dcc3d6ddee487786460a": {
-   "id": "45cfe1eb4a30dcc3d6ddee487786460a",
-   "company": "Tiemeaa",
-   "role": "Chpp Technician",
-   "location": "Liddell"
-  },
-  "4c1a5a1d3295a96de30b6307e9f27d8a": {
-   "id": "4c1a5a1d3295a96de30b6307e9f27d8a",
-   "company": "Southern Crosscare Inc",
-   "role": "Maintenance Officer - Cootamundra",
-   "location": "Cootamundra"
-  },
-  "35dc884b10b9e1d7355bcb1dc664340d": {
-   "id": "35dc884b10b9e1d7355bcb1dc664340d",
-   "company": "Structerre Consulting Engineers",
-   "role": "Geotechnical Field Technician",
-   "location": "Australia"
-  },
-  "fecfa11e5beb8594f1ce23dd86dcfe2c": {
-   "id": "fecfa11e5beb8594f1ce23dd86dcfe2c",
-   "company": "Cummins",
-   "role": "Technician - Field Service",
-   "location": "Muswellbrook"
-  },
-  "b86f22b3b02ba41057d6ed85d3ff8f22": {
-   "id": "b86f22b3b02ba41057d6ed85d3ff8f22",
-   "company": "Agricultural Appointments",
-   "role": "Service Technician (electrical) - Dubbo",
-   "location": "Dubbo"
   },
   "e943b125915e5a33e8cdf84374985223": {
    "id": "e943b125915e5a33e8cdf84374985223",
@@ -3620,11 +3626,29 @@
    "role": "Warehouse Assistant (casual)",
    "location": "Brisbane"
   },
-  "a5cfe09c7b81f604f650a1d64813ad95": {
-   "id": "a5cfe09c7b81f604f650a1d64813ad95",
-   "company": "Priceline Pty Ltd",
-   "role": "Beauty Advisor - Part Time",
-   "location": "All"
+  "5bf53c23a7e34743e3257c4e69e458b1": {
+   "id": "5bf53c23a7e34743e3257c4e69e458b1",
+   "company": "University of Technology Sydney",
+   "role": "Executive Assistant",
+   "location": "Sydney"
+  },
+  "41baedc87962ec1b759898032499a6ba": {
+   "id": "41baedc87962ec1b759898032499a6ba",
+   "company": "Eastern Health",
+   "role": "Fapmi Coordinator",
+   "location": "Melbourne"
+  },
+  "bdc806b25ab69a54d40d70aab9101936": {
+   "id": "bdc806b25ab69a54d40d70aab9101936",
+   "company": "NSW Department of Communities and Justice",
+   "role": "Advisor Data & Reporting - Dcj Legal",
+   "location": "Sydney"
+  },
+  "f3fa30f2d0b5d9d36d6709471c2fc85c": {
+   "id": "f3fa30f2d0b5d9d36d6709471c2fc85c",
+   "company": "WA Government Jobs",
+   "role": "Administrative Assistant",
+   "location": "Perth Metropolitan"
   },
   "01fffd302135e8385a509d90db983b6f": {
    "id": "01fffd302135e8385a509d90db983b6f",
@@ -3680,6 +3704,12 @@
    "role": "Facilities Coordinator",
    "location": "Brisbane"
   },
+  "ce9052eeba2b840099ea660bb7fb7d7b": {
+   "id": "ce9052eeba2b840099ea660bb7fb7d7b",
+   "company": "DCC Industry Group",
+   "role": "Executive Assistant",
+   "location": "Brisbane"
+  },
   "d6c4acf86e1a7cb49feb681bd024e335": {
    "id": "d6c4acf86e1a7cb49feb681bd024e335",
    "company": "UniLodge Living Group",
@@ -3697,6 +3727,12 @@
    "company": "Ernst & Young",
    "role": "Executive Assistant",
    "location": "Naarm – Melbourne"
+  },
+  "a10c89204bf83bbb96f5e2acb47b1432": {
+   "id": "a10c89204bf83bbb96f5e2acb47b1432",
+   "company": "Monash University",
+   "role": "Executive Assistant",
+   "location": "Melbourne"
   },
   "b43b43a21279a8e7c375bbd1ebfbca81": {
    "id": "b43b43a21279a8e7c375bbd1ebfbca81",
@@ -4069,42 +4105,6 @@
    "company": "Dixon Appointments",
    "role": "Operations Coordinator",
    "location": "Melbourne"
-  },
-  "8d0b3097a085c738ef75d96c0a71094a": {
-   "id": "8d0b3097a085c738ef75d96c0a71094a",
-   "company": "Linfox",
-   "role": "Project Coordinator",
-   "location": "Essendon Fields"
-  },
-  "89908faa41316900fec8573f8c76a546": {
-   "id": "89908faa41316900fec8573f8c76a546",
-   "company": "Carlisle Homes",
-   "role": "Executive Assistant",
-   "location": "Melbourne +2"
-  },
-  "e4c507bed22abac55a4bcf8aada5aced": {
-   "id": "e4c507bed22abac55a4bcf8aada5aced",
-   "company": "Queensland Government",
-   "role": "Executive Assistant, Youth Justice And Victim Support",
-   "location": "Moreton Bay"
-  },
-  "f42904d5202e7a3f83b06161e7876e10": {
-   "id": "f42904d5202e7a3f83b06161e7876e10",
-   "company": "CPB Contractors",
-   "role": "Virtual Superintendent Coordinator",
-   "location": "Melbourne"
-  },
-  "73c3362250e88ef250f47762b6a601e1": {
-   "id": "73c3362250e88ef250f47762b6a601e1",
-   "company": "Central Queensland University",
-   "role": "Project Officer - Agri-tech Education",
-   "location": "Rockhampton"
-  },
-  "61a8044dc4a778b3f823b704e36651fb": {
-   "id": "61a8044dc4a778b3f823b704e36651fb",
-   "company": "WA Government Jobs",
-   "role": "Administrative Assistant - Clinical Services Division",
-   "location": "Perth Metropolitan"
   }
  }
 }

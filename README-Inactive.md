@@ -14673,4 +14673,45 @@
 <tr><td>University of Sydney</td><td>Save Sight Institute Administrative Assistant</td><td>Sydney</td><td>2026-12-05</td></tr>
 <tr><td>Westpac</td><td>Executive Assistant</td><td>Sydney</td><td>2026-12-05</td></tr>
 <tr><td>Serco Asia Pacific</td><td>Workforce Coordinator</td><td>Lavadia</td><td>2026-12-05</td></tr>
+<tr><td>Park Hyatt Melbourne</td><td>Stage : Restauration</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>PPD (Thermo Fisher) UK</td><td>Production Support Specialist</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>Jobgether</td><td>Ai Automation Specialist For Podcast Production (longform, Shorts, Social Media)</td><td>Australia</td><td>2026-12-06</td></tr>
+<tr><td>Athena Home Loans</td><td>Graduate Accountant</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>Pepper Money</td><td>Compliance Officer (aml)</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>The Apex Group</td><td>Complaince Officer</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>Monash University</td><td>Business Analysis And Improvement Officer</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>EPA</td><td>Audit Officer</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>Toll Holdings Limited</td><td>Compliance Officer</td><td>Karratha</td><td>2026-12-06</td></tr>
+<tr><td>Iluka Resources</td><td>Business Analyst</td><td>Perth +1</td><td>2026-12-06</td></tr>
+<tr><td>BlueCare</td><td>Registered Nurse</td><td>Carbrook</td><td>2026-12-06</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse</td><td>Brisbane</td><td>2026-12-06</td></tr>
+<tr><td>Eastern Health</td><td>Pharmacy Technician</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>SVHA</td><td>Registered Nurse - Medical & Surgical Ward</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>SVHA</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>VMCH</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>Southern Cross Care QLD</td><td>Registered Nurses - Allora</td><td>Australia</td><td>2026-12-06</td></tr>
+<tr><td>Southern Cross Care Queensland</td><td>Registered Nurse - Murgon</td><td>Murgon</td><td>2026-12-06</td></tr>
+<tr><td>Southern Cross Care Queensland</td><td>Clinical Funding Officer/nurse - Mildura</td><td>Mildura</td><td>2026-12-06</td></tr>
+<tr><td>Southern Cross Care QLD</td><td>Registered Nurse - Mildura</td><td>Mildura</td><td>2026-12-06</td></tr>
+<tr><td>Southern Cross Care Queensland</td><td>Registered Nurses - Broken Hill</td><td>Broken Hill +2</td><td>2026-12-06</td></tr>
+<tr><td>Henderson Healthcare</td><td>Registered Nurse Casual Pool</td><td>Brisbane</td><td>2026-12-06</td></tr>
+<tr><td>VU Online</td><td>Tafe Sessional - Nursing</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>University of Technology Sydney</td><td>Lecturer, Physiotherapy</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>University of Technology Sydney</td><td>Postdoctoral Research Associate In Computational Vibroacoustics</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>University of Technology Sydney</td><td>Postdoctoral Research Associate – Mathquest</td><td>Sydney</td><td>2026-12-06</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse - Student Midwife</td><td>Toowoomba</td><td>2026-12-06</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse - Nursing Pool</td><td>Brisbane +1</td><td>2026-12-06</td></tr>
+<tr><td>Stryker</td><td>Field Service Engineer</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>Tiemeaa</td><td>Chpp Technician</td><td>Liddell</td><td>2026-12-06</td></tr>
+<tr><td>Southern Crosscare Inc</td><td>Maintenance Officer - Cootamundra</td><td>Cootamundra</td><td>2026-12-06</td></tr>
+<tr><td>Structerre Consulting Engineers</td><td>Geotechnical Field Technician</td><td>Australia</td><td>2026-12-06</td></tr>
+<tr><td>Cummins</td><td>Technician - Field Service</td><td>Muswellbrook</td><td>2026-12-06</td></tr>
+<tr><td>Agricultural Appointments</td><td>Service Technician (electrical) - Dubbo</td><td>Dubbo</td><td>2026-12-06</td></tr>
+<tr><td>Priceline Pty Ltd</td><td>Beauty Advisor - Part Time</td><td>All</td><td>2026-12-06</td></tr>
+<tr><td>Linfox</td><td>Project Coordinator</td><td>Essendon Fields</td><td>2026-12-06</td></tr>
+<tr><td>Carlisle Homes</td><td>Executive Assistant</td><td>Melbourne +2</td><td>2026-12-06</td></tr>
+<tr><td>Queensland Government</td><td>Executive Assistant, Youth Justice And Victim Support</td><td>Moreton Bay</td><td>2026-12-06</td></tr>
+<tr><td>CPB Contractors</td><td>Virtual Superintendent Coordinator</td><td>Melbourne</td><td>2026-12-06</td></tr>
+<tr><td>Central Queensland University</td><td>Project Officer - Agri-tech Education</td><td>Rockhampton</td><td>2026-12-06</td></tr>
+<tr><td>WA Government Jobs</td><td>Administrative Assistant - Clinical Services Division</td><td>Perth Metropolitan</td><td>2026-12-06</td></tr>
 </table>
