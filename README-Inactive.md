@@ -14714,4 +14714,18 @@
 <tr><td>CPB Contractors</td><td>Virtual Superintendent Coordinator</td><td>Melbourne</td><td>2026-12-06</td></tr>
 <tr><td>Central Queensland University</td><td>Project Officer - Agri-tech Education</td><td>Rockhampton</td><td>2026-12-06</td></tr>
 <tr><td>WA Government Jobs</td><td>Administrative Assistant - Clinical Services Division</td><td>Perth Metropolitan</td><td>2026-12-06</td></tr>
+<tr><td>BaptistCare</td><td>Registered Nurse</td><td>Coraki</td><td>2026-12-07</td></tr>
+<tr><td>Cabrini Health</td><td>Exercise Physiologist /physiotherapist Grade 2 - Outpatients</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>St John of God Health Care</td><td>Enrolled & Registered Nurses - Surgical Ward</td><td>Murdoch</td><td>2026-12-07</td></tr>
+<tr><td>MACG Medical & Aged Care Group</td><td>Registered Nurse - Carrum Downs Aged Care</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>Anglicare Sydney</td><td>Registered Nurse - Permanent Part Time</td><td>Sydney</td><td>2026-12-07</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Paediatric Post Graduate 2027</td><td>Clayton +2</td><td>2026-12-07</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Sub-acute Services, Sth 1</td><td>Heatherton</td><td>2026-12-07</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Paediatric Haematology And Oncology</td><td>Clayton +2</td><td>2026-12-07</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - North 1 - Dandenong</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Community</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>Monash Health</td><td>Physiotherapist Grade 2 - Monash Children's</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>TasNetworks</td><td>Training Specialist</td><td>Melbourne</td><td>2026-12-07</td></tr>
+<tr><td>Ernst & Young</td><td>Marketing Coordinator- Community Impact- Fixed Term Parental Leave Cover</td><td>Warrang – Sydney +1</td><td>2026-12-07</td></tr>
+<tr><td>Dixon Appointments</td><td>Operations Coordinator</td><td>Melbourne</td><td>2026-12-07</td></tr>
 </table>
