@@ -15235,4 +15235,46 @@
 <tr><td>Pacific Lutheran College</td><td>Executive Assistant</td><td>Queensland</td><td>2026-12-12</td></tr>
 <tr><td>RSL LifeCare LIMITED</td><td>Administration Assistant</td><td>Dubbo</td><td>2026-12-12</td></tr>
 <tr><td>APM</td><td>Administration Assistant</td><td>Sydney</td><td>2026-12-12</td></tr>
+<tr><td>Transport for NSW</td><td>Software Engineer (power Platform)</td><td>Sydney</td><td>2026-12-13</td></tr>
+<tr><td>Allura Partners</td><td>Credit Risk Data Scientist</td><td>Sydney</td><td>2026-12-13</td></tr>
+<tr><td>NSW Department of Communities and Justice</td><td>Financial Analyst</td><td>Sydney</td><td>2026-12-13</td></tr>
+<tr><td>NSW Department of Communities and Justice</td><td>Fraud Corruption Control Support Officer</td><td>Sydney</td><td>2026-12-13</td></tr>
+<tr><td>Cleanaway Waste Management Ltd</td><td>Accountant</td><td>Milton</td><td>2026-12-13</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Community Mental Health - Coffs Harbour</td><td>Coffs Harbour</td><td>2026-12-13</td></tr>
+<tr><td>University of Technology Sydney</td><td>Postdoctoral Research Associate</td><td>Sydney</td><td>2026-12-13</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Incentives Offered</td><td>Bingara</td><td>2026-12-13</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Community Nursing - Incentives Offered</td><td>Inverell +1</td><td>2026-12-13</td></tr>
+<tr><td>TLC Healthcare</td><td>Registered Nurse</td><td>Wallington</td><td>2026-12-13</td></tr>
+<tr><td>Careers Connections</td><td>Registered Nurse- Anaesthetic + PACU</td><td>Broken Hill</td><td>2026-12-13</td></tr>
+<tr><td>Australian Unity</td><td>Registered Nurse / Sienna Grange</td><td>Port Macquarie</td><td>2026-12-13</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - 3 Month Fixed Term Contract, St Catherines Bathurst</td><td>St Catherine'S</td><td>2026-12-13</td></tr>
+<tr><td>Alfred Health</td><td>Theatre Registered Nurse Pool</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Wesley Mission Queensland</td><td>Registered Nurse</td><td>Brisbane</td><td>2026-12-13</td></tr>
+<tr><td>Ramsay Health Care</td><td>Pharmacist</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>ACT Health</td><td>Registered Nurse Level 2 - Gastroenterology</td><td>Canberra +1</td><td>2026-12-13</td></tr>
+<tr><td>Ramsay Health Care</td><td>Registered Nurse - Day Oncology</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>GV Health</td><td>Registered Nurse - U3 (medical)</td><td>Shepparton</td><td>2026-12-13</td></tr>
+<tr><td>Alfred Health</td><td>Registered Nurse - Emergency</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Summerset</td><td>Registered Nurse - Casual</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Mansfield District Hospital</td><td>Registered Nurse</td><td>Brisbane</td><td>2026-12-13</td></tr>
+<tr><td>Calvary</td><td>Personal Care Worker</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Calvary Health Care</td><td>Support Worker - Cleaning</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Calvary</td><td>Support Worker - Cleaning</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Epworth HealthCare</td><td>Research Assistant (endometriosis)</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>ForHealth Group</td><td>Urgent Care Registered Nurse / Wentworthville / Full Time</td><td>Sydney</td><td>2026-12-13</td></tr>
+<tr><td>TELSTRA CORPORATION LIMITED</td><td>Field Delivery Telecommunications Trainee</td><td>Atherton +5</td><td>2026-12-13</td></tr>
+<tr><td>Bengalla Mining Company</td><td>Chpp Maintenance Technician</td><td>Muswellbrook</td><td>2026-12-13</td></tr>
+<tr><td>Komatsu Marketing Support Australia Pty Ltd</td><td>Boilermaker - Field Service (fifo)</td><td>Tom Price</td><td>2026-12-13</td></tr>
+<tr><td>Honeywell</td><td>Field Service Technician - Security & Ict Systems</td><td>Cairns</td><td>2026-12-13</td></tr>
+<tr><td>EnerMech</td><td>High Pressure Waterblasting (hpw) Technician</td><td>Wagerup</td><td>2026-12-13</td></tr>
+<tr><td>Sodexo</td><td>Electrician / Commercial Kitchen Equipment Service Technician / Fifo / 8:6 / Western Australia</td><td>Western Australia</td><td>2026-12-13</td></tr>
+<tr><td>Sodexo HCA Clear Lake</td><td>Electrician / Commercial Kitchen Equipment Service Technician / Fifo / 8:6 / Western Australia</td><td>Western Australia</td><td>2026-12-13</td></tr>
+<tr><td>Salvation Army Australia</td><td>Part-time Sales Assistant - North Melbourne</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Longreach Recruitment</td><td>Junior Document Controller/ Project Administrator</td><td>Unknown +1</td><td>2026-12-13</td></tr>
+<tr><td>City of Yarra</td><td>Executive Assistant - Community Strengthening</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Western Bulldogs</td><td>Venue Operations Coordinator</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Queensland Health</td><td>Project Coordinator</td><td>Mount Isa</td><td>2026-12-13</td></tr>
+<tr><td>Austin Health</td><td>Data Coordinator</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>CPB Contractors</td><td>Executive Assistant To The Elt</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>Country Fire Authority</td><td>Project Coordinator - Aviation Research</td><td>Melbourne</td><td>2026-12-13</td></tr>
 </table>
