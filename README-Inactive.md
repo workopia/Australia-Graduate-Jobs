@@ -15277,4 +15277,11 @@
 <tr><td>Austin Health</td><td>Data Coordinator</td><td>Melbourne</td><td>2026-12-13</td></tr>
 <tr><td>CPB Contractors</td><td>Executive Assistant To The Elt</td><td>Melbourne</td><td>2026-12-13</td></tr>
 <tr><td>Country Fire Authority</td><td>Project Coordinator - Aviation Research</td><td>Melbourne</td><td>2026-12-13</td></tr>
+<tr><td>LION Digital</td><td>Support Intern</td><td>Unknown</td><td>2026-12-14</td></tr>
+<tr><td>DXC Technology Australia & New Zealand</td><td>2027 Graduate - Ai & Innovation Full Stack Engineer</td><td>Melbourne</td><td>2026-12-14</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Intensive Care Unit - Incentives Offered</td><td>Tamworth</td><td>2026-12-14</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse -scrub/scout - Cooma Hospital</td><td>Cooma</td><td>2026-12-14</td></tr>
+<tr><td>AGL Energy Limited</td><td>Wind Service Technician</td><td>Hallett +1</td><td>2026-12-14</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Retail Associate / Sunglass Hut Bondi Junction, Nsw</td><td>Sydney</td><td>2026-12-14</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Parramatta</td><td>Sydney</td><td>2026-12-14</td></tr>
 </table>

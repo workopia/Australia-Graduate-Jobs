@@ -1,12 +1,18 @@
 {
- "asOf": "2026-12-13",
- "count": 688,
+ "asOf": "2026-12-14",
+ "count": 687,
  "jobs": {
   "2fba1422065f7bd97a3b5fca5fe86ea1": {
    "id": "2fba1422065f7bd97a3b5fca5fe86ea1",
    "company": "Luxottica Retail Australia Pty Ltd",
    "role": "Financial Planning Internship",
    "location": "Milano"
+  },
+  "27e1efb44e5cb8ce1945232ba5672d5b": {
+   "id": "27e1efb44e5cb8ce1945232ba5672d5b",
+   "company": "Marriott International",
+   "role": "Finance Intern",
+   "location": "Australia"
   },
   "4753d7ef9fa62acbb71e1d63887514fa": {
    "id": "4753d7ef9fa62acbb71e1d63887514fa",
@@ -476,12 +482,6 @@
    "role": "Veterinary Technician Internship - Arh Brisbane",
    "location": "Brisbane"
   },
-  "ac62811052acaf5f3008cf925b8837eb": {
-   "id": "ac62811052acaf5f3008cf925b8837eb",
-   "company": "LION Digital",
-   "role": "Support Intern",
-   "location": "Unknown"
-  },
   "457522d399c725ca5344f44e3ec1a6f3": {
    "id": "457522d399c725ca5344f44e3ec1a6f3",
    "company": "SAS",
@@ -559,12 +559,6 @@
    "company": "TikTok",
    "role": "Frontend Software Engineer Graduate (tiktok Foundation) - 2027 Start (bs/ms)",
    "location": "Sydney"
-  },
-  "5327b1820e9497a5fd24a65f1dcbd26a": {
-   "id": "5327b1820e9497a5fd24a65f1dcbd26a",
-   "company": "DXC Technology Australia & New Zealand",
-   "role": "2027 Graduate - Ai & Innovation Full Stack Engineer",
-   "location": "Melbourne"
   },
   "e40a59879b43c16ab40ed878b91f9efa": {
    "id": "e40a59879b43c16ab40ed878b91f9efa",
@@ -1718,16 +1712,16 @@
    "role": "Graduate Accountant - Red Lion Advisory",
    "location": "Bendigo"
   },
-  "89806b486c2be9ff5a8b8dc2ca4517cc": {
-   "id": "89806b486c2be9ff5a8b8dc2ca4517cc",
-   "company": "IBM",
-   "role": "Graduate/Associate Experience Consultant-Customer & Experience Transformation",
-   "location": "Sydney"
-  },
   "ac314f9f206bf67c9181bbfc54720fc4": {
    "id": "ac314f9f206bf67c9181bbfc54720fc4",
    "company": "IBM",
    "role": "Graduate/Associate Business Transformation Consultant-Enterprise Strategy",
+   "location": "Sydney"
+  },
+  "89806b486c2be9ff5a8b8dc2ca4517cc": {
+   "id": "89806b486c2be9ff5a8b8dc2ca4517cc",
+   "company": "IBM",
+   "role": "Graduate/Associate Experience Consultant-Customer & Experience Transformation",
    "location": "Sydney"
   },
   "366d361f92467d79c08cb937c4ba3fd2": {
@@ -2210,6 +2204,18 @@
    "role": "Contracts & Compliance Specialist",
    "location": "Sydney"
   },
+  "9212660c57610c966a7ac07f8a107ce2": {
+   "id": "9212660c57610c966a7ac07f8a107ce2",
+   "company": "Eastern Health",
+   "role": "Physiotherapist",
+   "location": "Melbourne"
+  },
+  "32612d87b16068a3b280dcd5a38c93b7": {
+   "id": "32612d87b16068a3b280dcd5a38c93b7",
+   "company": "CATHOLIC SCHOOLS PARRAMATTA DIOCESE Ltd",
+   "role": "Job Title: Classroom & Learning Support",
+   "location": "Sydney"
+  },
   "e352ecda9e5719fe76bd6888ad075c9e": {
    "id": "e352ecda9e5719fe76bd6888ad075c9e",
    "company": "NSW Health",
@@ -2678,17 +2684,11 @@
    "role": "Registered Nurse - Icu/ccu - Temp Ft",
    "location": "Prairiewood +1"
   },
-  "8ab60649f7d4569ddc7ae952c2206e2e": {
-   "id": "8ab60649f7d4569ddc7ae952c2206e2e",
-   "company": "NSW Health",
-   "role": "Registered Nurse - Intensive Care Unit - Incentives Offered",
-   "location": "Tamworth"
-  },
-  "de5d7712ed2666e9bfd8a1193d46a445": {
-   "id": "de5d7712ed2666e9bfd8a1193d46a445",
-   "company": "NSW Health",
-   "role": "Registered Nurse -scrub/scout - Cooma Hospital",
-   "location": "Cooma"
+  "9bd43139772f0c6c2be2502d207abb15": {
+   "id": "9bd43139772f0c6c2be2502d207abb15",
+   "company": "BHP Group Ltd",
+   "role": "Refrigeration Technician / Waio / Eastern Mines / Roster 7:7",
+   "location": "Jimblebar"
   },
   "5f6311ca8675e9dc0b69cbcddabf818c": {
    "id": "5f6311ca8675e9dc0b69cbcddabf818c",
@@ -3164,11 +3164,11 @@
    "role": "Locksmith Service Technician",
    "location": "Launceston"
   },
-  "e907561d8bf5f181a74e9058cfd90a3c": {
-   "id": "e907561d8bf5f181a74e9058cfd90a3c",
-   "company": "AGL Energy Limited",
-   "role": "Wind Service Technician",
-   "location": "Hallett +1"
+  "78f7890105fc6ce2264f14f70be5d708": {
+   "id": "78f7890105fc6ce2264f14f70be5d708",
+   "company": "Mountain Warehouse",
+   "role": "Casual Retail Sales Assistant",
+   "location": "Melbourne"
   },
   "7481ccdc914ff4706f7607a77f6a495e": {
    "id": "7481ccdc914ff4706f7607a77f6a495e",
@@ -3343,6 +3343,12 @@
    "company": "Petbarn",
    "role": "Casual Sales Assistant - Petbarn Caulfield South",
    "location": "Melbourne"
+  },
+  "4bfbad338aefe64ec8066e92430f713d": {
+   "id": "4bfbad338aefe64ec8066e92430f713d",
+   "company": "Princess Polly",
+   "role": "Casual Sales Associate Nsw & Qld",
+   "location": "Sydney"
   },
   "30f31e6fc6af4571d2b7375194838937": {
    "id": "30f31e6fc6af4571d2b7375194838937",
@@ -3636,18 +3642,6 @@
    "id": "4764c494337e480719ac784df9972d69",
    "company": "Luxottica Retail Australia Pty Ltd",
    "role": "Retail Associate / Sunglass Hut Myer Bondi Junction, Nsw 1",
-   "location": "Sydney"
-  },
-  "1b63c00a5e7f4f9c0d35fa663e95ba4b": {
-   "id": "1b63c00a5e7f4f9c0d35fa663e95ba4b",
-   "company": "Luxottica Retail Australia Pty Ltd",
-   "role": "Retail Associate / Sunglass Hut Bondi Junction, Nsw",
-   "location": "Sydney"
-  },
-  "57b75a990fc59dc9163a17a07be9e2a1": {
-   "id": "57b75a990fc59dc9163a17a07be9e2a1",
-   "company": "ALDI STORES LIMITED",
-   "role": "Retail Assistant - Parramatta",
    "location": "Sydney"
   },
   "3377f8393768d0577d3717281fa87fe1": {
