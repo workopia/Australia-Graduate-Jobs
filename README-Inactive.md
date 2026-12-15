@@ -15284,4 +15284,109 @@
 <tr><td>AGL Energy Limited</td><td>Wind Service Technician</td><td>Hallett +1</td><td>2026-12-14</td></tr>
 <tr><td>Luxottica Retail Australia Pty Ltd</td><td>Retail Associate / Sunglass Hut Bondi Junction, Nsw</td><td>Sydney</td><td>2026-12-14</td></tr>
 <tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Parramatta</td><td>Sydney</td><td>2026-12-14</td></tr>
+<tr><td>AJG United Kingdom</td><td>Internship - Nt Workers Compensation</td><td>66 Smith Street</td><td>2026-12-15</td></tr>
+<tr><td>Greencross</td><td>Veterinary Technician Internship - Arh Brisbane</td><td>Brisbane</td><td>2026-12-15</td></tr>
+<tr><td>Camp Australia</td><td>Software Engineer</td><td>Australia</td><td>2026-12-15</td></tr>
+<tr><td>Jobgether</td><td>Review Support Specialist</td><td>Australia</td><td>2026-12-15</td></tr>
+<tr><td>Catholic Schools Parramatta Diocese</td><td>Job Title: Ict Assistant</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>IBM</td><td>Graduate/Associate Experience Consultant-Customer & Experience Transformation</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>APA Group</td><td>Regulatory Reporting Accountant</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Caterpillar of Australia</td><td>Business Analyst – Mining Solutions Asia Pacific</td><td>Melbourne +2</td><td>2026-12-15</td></tr>
+<tr><td>Ramsay Health Care</td><td>Accountant</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>eMarket Experts</td><td>Business Analyst</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Kelsian Group</td><td>Contracts & Compliance Specialist</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>CATHOLIC SCHOOLS PARRAMATTA DIOCESE Ltd</td><td>Job Title: Classroom & Learning Support</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Melbourne Health</td><td>Family Peer Worker - Eating Disorders Stream</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Melbourne Health</td><td>Carer Peer Support Worker</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Australian Unity</td><td>Home Care Support Worker - Ashfield</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Respect Group Limited</td><td>Registered Nurse</td><td>Avonlea</td><td>2026-12-15</td></tr>
+<tr><td>Bolton Clarke</td><td>Personal Care Worker</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>ACT Health</td><td>Registered Nurse Level 2 - Perioperative Suite</td><td>North Canberra +2</td><td>2026-12-15</td></tr>
+<tr><td>Canberra Health Services</td><td>Registered Nurse Level 2 - Clinical Development Nurse, Acute Care Of The Elderly, Ward 11b</td><td>Canberra +1</td><td>2026-12-15</td></tr>
+<tr><td>ACT Health</td><td>Registered Nurse Level 2 - High School Immunisation Coordinator</td><td>Canberra +1</td><td>2026-12-15</td></tr>
+<tr><td>Gippsland Health Alliance</td><td>Registered Nurse</td><td>Sale</td><td>2026-12-15</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Hunters Hill</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>BlueCare</td><td>Registered Nurse</td><td>Hervey Bay +1</td><td>2026-12-15</td></tr>
+<tr><td>Monash Health</td><td>Physiotherapist Grade 2 - Community</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>St John of God Health Care</td><td>Enrolled & Registered Nurse - Palliative Care</td><td>Bunbury</td><td>2026-12-15</td></tr>
+<tr><td>Dementia Support Australia</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>RMIT</td><td>Casual Sessional: Nursing</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>SVHA</td><td>Registered Nurses - Medical/rehab</td><td>Brisbane</td><td>2026-12-15</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Personal Care Assistant</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>St Vincent’s Hospital Melbourne</td><td>Registered Nurses - Medical/rehab</td><td>Brisbane</td><td>2026-12-15</td></tr>
+<tr><td>St Vincent’s Hospital Melbourne</td><td>Registered Nurse @ Maroochydore</td><td>Maroochydore</td><td>2026-12-15</td></tr>
+<tr><td>Nexus Hospitals</td><td>Rn/ En - Scrub/ Scout Ophthalmology Surgery - Pt</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>ForHealth Group</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>BaptistCare</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>UNSW</td><td>Research Associate</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Infinite Care</td><td>Registered Nurse</td><td>Brisbane</td><td>2026-12-15</td></tr>
+<tr><td>Eastern Health</td><td>Physiotherapist - Community Rehabilitation Program</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Eastern Health</td><td>Respiratory Physician - Internal Locums</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>SA Health</td><td>Registered Nurse - Casual - Streaky Bay</td><td>Streaky Bay</td><td>2026-12-15</td></tr>
+<tr><td>Queensland Health</td><td>First Nations Registered Nurse</td><td>Brisbane +1</td><td>2026-12-15</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse (bundaberg)</td><td>Bundaberg</td><td>2026-12-15</td></tr>
+<tr><td>Queensland Health</td><td>Enrolled Nurse Advanced Skills (emergency)</td><td>Gladstone</td><td>2026-12-15</td></tr>
+<tr><td>Lifeblood</td><td>Registered Nurse - Maroochydore</td><td>Maroochydore</td><td>2026-12-15</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse, General Ward (medical) - Ballina</td><td>Ballina</td><td>2026-12-15</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Anaesthetic/pacu</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Wagga Wagga Renal Unit</td><td>Wagga Wagga</td><td>2026-12-15</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Surgical Ward - Cooma Hospital</td><td>Cooma</td><td>2026-12-15</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Special Care Nursery - Coffs Harbour</td><td>Coffs Harbour</td><td>2026-12-15</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Icu/ccu - Temp Ft</td><td>Prairiewood +1</td><td>2026-12-15</td></tr>
+<tr><td>Incitec Pivot</td><td>Maintenance Technician</td><td>Moree</td><td>2026-12-15</td></tr>
+<tr><td>JBS Australia Pty Ltd</td><td>Maintenance Greaser</td><td>Dinmore</td><td>2026-12-15</td></tr>
+<tr><td>Eagers Automotive</td><td>Technician</td><td>Glenelg</td><td>2026-12-15</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Maintenance - Duty Technician</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Funlab</td><td>Facilities Technician</td><td>Glen Waverley +1</td><td>2026-12-15</td></tr>
+<tr><td>Newmont Corporation</td><td>Service Technician - Mobile Maintenance</td><td>Tanami</td><td>2026-12-15</td></tr>
+<tr><td>Solar Turbines</td><td>Field Service Representative (gas Turbines)</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Thales Group</td><td>Maintenance Support Technician</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Ventia</td><td>Refrigeration Mechanic / Hvac</td><td>Garden Island</td><td>2026-12-15</td></tr>
+<tr><td>Caterpillar Inc.</td><td>Field Service Representative (gas Turbines)</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Access Hardware</td><td>Locksmith Service Technician</td><td>Launceston</td><td>2026-12-15</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Newton</td><td>Newton</td><td>2026-12-15</td></tr>
+<tr><td>MUJI</td><td>Part-time Retail Sales Assistant</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Eaglehawk</td><td>Eaglehawk</td><td>2026-12-15</td></tr>
+<tr><td>Hanes Australasia</td><td>Casual Sales Assistant / Bonds / Airport West</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>POP MART Global</td><td>Christmas Casual Sales Associate (chadstone)</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>DECJUBA</td><td>Casual Retail Assistant / Harbourtown</td><td>Adelaide Airport</td><td>2026-12-15</td></tr>
+<tr><td>Lockheed Martin Australia</td><td>Warehouse Officer - Level 3</td><td>Yerriyong</td><td>2026-12-15</td></tr>
+<tr><td>Scape Australia</td><td>Customer Experience - Casual</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Salvation Army Australia</td><td>Part-time Sales Assistant - Cranbourne</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Salvation Army Australia</td><td>Sales Assistant - Cranbourne</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Salvation Army Australia</td><td>Part-time Sales Assistant - Narre Warren</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Repco Australia - A Division of GPC Asia Pacific</td><td>Customer Sales & Service - Repco Karratha - Full Time</td><td>Karratha</td><td>2026-12-15</td></tr>
+<tr><td>Newmont Corporation</td><td>Technician, Warehouse</td><td>Boddington</td><td>2026-12-15</td></tr>
+<tr><td>GPC Pacific Asia</td><td>Customer Sales & Service - Repco Karratha - Full Time</td><td>Karratha</td><td>2026-12-15</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Mildura</td><td>Mildura</td><td>2026-12-15</td></tr>
+<tr><td>H&M</td><td>Part Time Sales Advisor (chadstone, Melbourne) - 1 November 2026 To 31 January 2027</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Retail Associate / Opsm Coffs Harbour, Nsw</td><td>Coffs Harbour</td><td>2026-12-15</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Retail Associate / Sunglass Hut Myer Bondi Junction, Nsw 1</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>WA Government</td><td>Administrative Assistant</td><td>Perth</td><td>2026-12-15</td></tr>
+<tr><td>NSW Health</td><td>Hospital Assistant</td><td>Coonabarabran</td><td>2026-12-15</td></tr>
+<tr><td>Respect Group Limited</td><td>Administration Assistant</td><td>Kalgoorlie</td><td>2026-12-15</td></tr>
+<tr><td>Ventia</td><td>Vegetation Management Coordinator (bm)</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>White Fox Boutique</td><td>Merchandise Planning Admin Assistant</td><td>Sydney +1</td><td>2026-12-15</td></tr>
+<tr><td>Barwon Health</td><td>Administration Assistant (grade 1), Cherry Creek Casual Pool</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Lifestyle Communities</td><td>Home Delivery Coordinator - North West</td><td>Victoria +1</td><td>2026-12-15</td></tr>
+<tr><td>Buildcorp</td><td>Executive Team Assistant</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Buildcorp</td><td>Executive Assistant</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Old Reynella, Adelaide Administration Assistant Sa 5161</td><td>Adelaide</td><td>2026-12-15</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>Executive Assistant</td><td>Adelaide Metro Southern</td><td>2026-12-15</td></tr>
+<tr><td>ASC</td><td>Project Administrator</td><td>Henderson +1</td><td>2026-12-15</td></tr>
+<tr><td>WA Government Jobs</td><td>Executive Assistant</td><td>Perth Metropolitan</td><td>2026-12-15</td></tr>
+<tr><td>WA Government Jobs</td><td>Administrative Assistant</td><td>Perth Metropolitan</td><td>2026-12-15</td></tr>
+<tr><td>Central Queensland University</td><td>Coordinator Student And Campus Experience</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Chisholm Institute of TAFE</td><td>Project And Secretariat Coordinator - Victorian Digital Skills Compact</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Airlite Group</td><td>Operations Coordinator</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Tasmanian State Service</td><td>Administrative Assistant (500765l1)</td><td>Ulverstone</td><td>2026-12-15</td></tr>
+<tr><td>Ericsson</td><td>Executive Assistant</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Civmec Ltd</td><td>Project Coordinator</td><td>Port Hedland</td><td>2026-12-15</td></tr>
+<tr><td>MARSH MCLENNAN</td><td>Executive Assistant And Functional Co-ordinator – Supporting General Counsel</td><td>Sydney</td><td>2026-12-15</td></tr>
+<tr><td>Northeast Health Wangaratta</td><td>Community Access Administration Assistant</td><td>Wangaratta</td><td>2026-12-15</td></tr>
+<tr><td>RMIT</td><td>Expression Of Interest: Stem Outreach Program Facilitator</td><td>Melbourne</td><td>2026-12-15</td></tr>
+<tr><td>Brightwater</td><td>Casual Administration Assistant - Relief Pool</td><td>Perth</td><td>2026-12-15</td></tr>
+<tr><td>Bega Cheese</td><td>Quality Coordinator</td><td>Bega</td><td>2026-12-15</td></tr>
+<tr><td>Yarra City Council</td><td>Executive Assistant - Community Strengthening</td><td>Melbourne</td><td>2026-12-15</td></tr>
 </table>
