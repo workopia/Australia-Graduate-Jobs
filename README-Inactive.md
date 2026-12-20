@@ -15800,4 +15800,64 @@
 <tr><td>Louis Vuitton</td><td>Executive Assistant</td><td>Sydney</td><td>2026-12-19</td></tr>
 <tr><td>Burson Auto Parts</td><td>Network Development Coordinator</td><td>Melbourne</td><td>2026-12-19</td></tr>
 <tr><td>ANU</td><td>Project Coordinator</td><td>Canberra +1</td><td>2026-12-19</td></tr>
+<tr><td>Mandarin Oriental Hotel Group</td><td>Rb&e Intern</td><td>Australia</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Backend Software Engineer Intern (data Trust And Safety) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Backend Engineer Intern (tiktok Live) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Frontend Engineer Intern (tiktok Live) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Frontend Software Engineer Intern (tiktok Foundation) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Software Engineer Graduate (multimedia Arch-live) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Backend Software Engineer Graduate (trust And Safety Engineering) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Frontend Engineer Graduate, Tiktok Live (sydney) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Frontend Software Engineer Graduate (tiktok Foundation) - 2027 Start (bs/ms)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>Leidos</td><td>Software Engineer</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Algorithm Engineer Intern (tiktok Live Revenue) - 2027 Start (phd)</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Business Analyst Graduate (gbs) - 2027 Start</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>DFK Gooding Partners</td><td>Graduate Accountant</td><td>Perth</td><td>2026-12-20</td></tr>
+<tr><td>Matthews Steer Accountants & Advisors</td><td>Graduate Accountant</td><td>Victoria</td><td>2026-12-20</td></tr>
+<tr><td>ESV Business advice and accounting</td><td>Graduate Accountant</td><td>Australia</td><td>2026-12-20</td></tr>
+<tr><td>PURVIEW ASIA PACIFIC PTE. LTD.</td><td>Market Data Business Support</td><td>Islandwide</td><td>2026-12-20</td></tr>
+<tr><td>National Heavy Vehicle Regulator</td><td>Product Analyst</td><td>Brisbane +2</td><td>2026-12-20</td></tr>
+<tr><td>Charles Sturt University</td><td>Organisational Development Adviser</td><td>Albury-Wodonga +5</td><td>2026-12-20</td></tr>
+<tr><td>Estia Health</td><td>Registered Nurse And Care Documentation Lead_full Time_noosa Qld</td><td>Maroochydore</td><td>2026-12-20</td></tr>
+<tr><td>RMIT</td><td>Casual Sessional: Nursing</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Rehab At Home - Physiotherapist</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Cerebral Palsy Alliance</td><td>Disability Support Practitioner - Casual</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>Cerebral Palsy Alliance</td><td>Disability Support Practitioner</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Neonatal Services Registered Nurse</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Calvary Health Care</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Alfred Health</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Medrecruit</td><td>Resident Medical Officer - Medicine - General Medicine / Physician</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>Avina</td><td>Physiotherapist</td><td>Brisbane</td><td>2026-12-20</td></tr>
+<tr><td>Avina Therapy</td><td>Physiotherapist</td><td>Brisbane</td><td>2026-12-20</td></tr>
+<tr><td>Columbia Aged Care</td><td>Registered Nurse - Chatswood Aged Care</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>Ozcare</td><td>Registered Nurse - Residential Care (night Shift)</td><td>Maroochydore</td><td>2026-12-20</td></tr>
+<tr><td>Alfred Health</td><td>Specialist Clinics Registered Nurse</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Ramsay Health Care</td><td>Dispensary Technician</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Calvary</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Arcare</td><td>Personal Support Worker</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>RoboFit</td><td>Physiotherapist – Full Time</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Grampians Health</td><td>Registered Nurse/enrolled Nurse / Oxley</td><td>Horsham</td><td>2026-12-20</td></tr>
+<tr><td>East Grampians Health Service</td><td>Registered Undergraduate Student Of Nursing (ruson)/registered Undergraduate Student Of Midwifery (rusom) – Acute Services</td><td>Ararat</td><td>2026-12-20</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Medical Ward - Eurobodalla</td><td>Moruya +1</td><td>2026-12-20</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse Neurosurgery</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Emergency Department - Eurobodalla</td><td>Moruya +1</td><td>2026-12-20</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Mental Health Hub (mhhub)</td><td>Orange</td><td>2026-12-20</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Overhaul Maintenance Technician</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Maintenance Technician - Electrical</td><td>Nowergup</td><td>2026-12-20</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Lakemba</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>EssilorLuxottica</td><td>Associate Dispenser</td><td>Australia</td><td>2026-12-20</td></tr>
+<tr><td>Austin Group</td><td>Digital Marketing Coordinator</td><td>Melbourne +1</td><td>2026-12-20</td></tr>
+<tr><td>Symal</td><td>Plant & Material Coordinator</td><td>Australia</td><td>2026-12-20</td></tr>
+<tr><td>University of Western Australia</td><td>Executive Assistant</td><td>Crawley</td><td>2026-12-20</td></tr>
+<tr><td>Launch Recruitment Agency</td><td>Executive Assistant</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>Miller Leith</td><td>Project Coordinator</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Ritchie Brothers Auctioneers</td><td>Yard Coordinator (townsville)</td><td>Townsville</td><td>2026-12-20</td></tr>
+<tr><td>DHL Group</td><td>Coordinator</td><td>New South Wales +1</td><td>2026-12-20</td></tr>
+<tr><td>University of Technology Sydney</td><td>Executive Assistant</td><td>Sydney</td><td>2026-12-20</td></tr>
+<tr><td>The Lost Dogs’ Home</td><td>Pathways Coordinator - Fixed Term 6 Month Contract</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Australian Department of Industry, Innovation & Science</td><td>Executive Assistant, Aps Level 4 & Aps Level 5, Australian Trade Remedies Commission</td><td>Melbourne</td><td>2026-12-20</td></tr>
+<tr><td>Gippsland Health Alliance</td><td>Project Coordinator - Elective Surgery Information System (esis) Expansion Project</td><td>Sale</td><td>2026-12-20</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>Aso2 - Ward Admin Assistant</td><td>Adelaide Metro Southern</td><td>2026-12-20</td></tr>
+<tr><td>IKEA</td><td>Customer Coordinator</td><td>Perth</td><td>2026-12-20</td></tr>
+<tr><td>NT Government</td><td>Regional Coordinator</td><td>Alice Springs</td><td>2026-12-20</td></tr>
 </table>
