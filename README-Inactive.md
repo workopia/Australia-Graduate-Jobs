@@ -15860,4 +15860,31 @@
 <tr><td>Central Adelaide Local Health Network</td><td>Aso2 - Ward Admin Assistant</td><td>Adelaide Metro Southern</td><td>2026-12-20</td></tr>
 <tr><td>IKEA</td><td>Customer Coordinator</td><td>Perth</td><td>2026-12-20</td></tr>
 <tr><td>NT Government</td><td>Regional Coordinator</td><td>Alice Springs</td><td>2026-12-20</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Surgical Outpatient Stomal Therapy - Eurobodalla</td><td>Moruya +1</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Paediatrics And Special Care Nursery - Eurobodalla</td><td>Moruya +1</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse</td><td>Westmead +1</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse General Medicine & Neurology</td><td>Hornsby +1</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Critical Care - Eurobodalla</td><td>Moruya +1</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Nurse Bank - Perm Ft/pt</td><td>Prairiewood +1</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Theatre & Recovery</td><td>Mudgee</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Peri-operative Services - Perm Ft/pt</td><td>Bankstown +1</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse (rn2-8), Primary Care - Various - Lithgow Correctional Centre</td><td>Marrangroo</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse (rn2-8), Adolescent Health - Primary Care - Ppt 24 Hours P/week - Reiby Juvenile Justice Centre</td><td>Airds</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Rehabilitation Unit</td><td>Kurri Kurri</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse Anaesthetics - Targeted</td><td>New Lambton</td><td>2026-12-21</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Recovery - Targeted</td><td>New Lambton</td><td>2026-12-21</td></tr>
+<tr><td>Uniting</td><td>Registered Nurse</td><td>Australia</td><td>2026-12-21</td></tr>
+<tr><td>West Gippsland Healthcare Group</td><td>Registered Nurse Perioperative Services (fixed Term)</td><td>Warragul</td><td>2026-12-21</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Urgent Care Clinic</td><td>Cranbourne +1</td><td>2026-12-21</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Adult Mental Health</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>Western District Health Service</td><td>Registered Nurse</td><td>Casterton</td><td>2026-12-21</td></tr>
+<tr><td>Medrecruit</td><td>Registrar - Medicine - General Medicine / Physician</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>St John of God Accord</td><td>Disability Support Worker</td><td>Melbourne</td><td>2026-12-21</td></tr>
+<tr><td>UnitingCare</td><td>Registered Nurse</td><td>Australia</td><td>2026-12-21</td></tr>
+<tr><td>IRT</td><td>Registered Nurse - Qld</td><td>Meridan Plains</td><td>2026-12-21</td></tr>
+<tr><td>IRT</td><td>Registered Nurse - Sarah Claydon An Irt Community</td><td>Shoalhaven +2</td><td>2026-12-21</td></tr>
+<tr><td>Estia Health</td><td>Registered Nurse / Casual</td><td>Forster</td><td>2026-12-21</td></tr>
+<tr><td>Hyatt Hotels Corporation</td><td>Engineer- Hvac Specialist</td><td>Australia</td><td>2026-12-21</td></tr>
+<tr><td>Thales Group</td><td>Maintenance Fitter</td><td>Benalla</td><td>2026-12-21</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Riverwood</td><td>Sydney</td><td>2026-12-21</td></tr>
 </table>
