@@ -15887,4 +15887,105 @@
 <tr><td>Hyatt Hotels Corporation</td><td>Engineer- Hvac Specialist</td><td>Australia</td><td>2026-12-21</td></tr>
 <tr><td>Thales Group</td><td>Maintenance Fitter</td><td>Benalla</td><td>2026-12-21</td></tr>
 <tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Riverwood</td><td>Sydney</td><td>2026-12-21</td></tr>
+<tr><td>Mandarin Oriental Hotel Group</td><td>Front Office Intern</td><td>Australia</td><td>2026-12-22</td></tr>
+<tr><td>Verbrec</td><td>Ict Support Officer</td><td>CBD & Inner Suburbs</td><td>2026-12-22</td></tr>
+<tr><td>Visy</td><td>Automation Engineer / Electrical Engineer - Industrial Controls</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>HP</td><td>College Intern - Financial Analyst</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>HP Inc</td><td>College Intern - Financial Analyst</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Grace Worldwide</td><td>Gcw - Group Compliance Officer</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Hancock Iron Ore</td><td>Financial Analyst</td><td>Australia</td><td>2026-12-22</td></tr>
+<tr><td>SunRice</td><td>Commercial Finance Analyst</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Project Finance Analyst</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Accenture</td><td>Business Analyst – Expression Of Interest</td><td>Perth</td><td>2026-12-22</td></tr>
+<tr><td>dnata catering</td><td>Food Safety & Compliance Coordinator</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist - Private Practice</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>RMIT</td><td>Research Assistant</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Villa Maria Fortitude Valley - Max Term Position</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>TLC Healthcare</td><td>Graduate Registered Nurse</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Respect Group Limited</td><td>Registered Nurse - Casual Shifts</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Child And Family Health Registered Nurse</td><td>Auburn +2</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse Coronary Care Unit</td><td>Blacktown</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - John Beasley Ward</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - General Ward - Dorrigo Health Campus</td><td>Dorrigo</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Community Palliative Care - Coffs Harbour Health Campus</td><td>Coffs Harbour +1</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - B7north Medical/surgical & Infant Unit - Temporary Full Time/part Time - Sydney Children's Hospital</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Medical/surgical - Temp Ft/pt</td><td>Prairiewood +1</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse- Orthopaedic Unit Wmh</td><td>Westmead</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Enrolled Nurse- K12b Cardiology Wmh</td><td>Westmead</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse- K12b Cardiology Wmh</td><td>Westmead</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Accident & Emergency (5-10k Incentives Offered)</td><td>Forbes</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Emergency Department - 5-10k Incentives Offered</td><td>Parkes</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse -ward D5- Respiratory And Cystic Fibrosis Westmead Hospital (permanent)</td><td>Westmead</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse -ward K9b- Colorectal And Upper Gi</td><td>Westmead</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Cardio-thoracic Unit (permanent)</td><td>Westmead</td><td>2026-12-22</td></tr>
+<tr><td>University of Technology Sydney</td><td>Postdoctoral Research Associate</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>East Grampians Health Service</td><td>Registered Nurse – Willaura Health Care</td><td>Ararat</td><td>2026-12-22</td></tr>
+<tr><td>Nexus Hospitals</td><td>Registered Nurse - Anaesthetics And Recovery - Casual</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>ForHealth Group</td><td>Registered Nurse</td><td>Oxley +2</td><td>2026-12-22</td></tr>
+<tr><td>North Memorial Health</td><td>Registered Nurse: Labor And Delivery Unit</td><td>Maple Grove</td><td>2026-12-22</td></tr>
+<tr><td>Victorian Aboriginal Child Care Agency</td><td>Case Support Worker - Foster Care</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Austin Health</td><td>Registered Nurse G2 - Cardiothoracic</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Vitalis Healthcare at Home</td><td>Female Home Care Support Worker – North Shore Area</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Opal HealthCare</td><td>Registered Nurse - Wahroonga Place Care Community</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>The GEO Group Australia</td><td>Registered Nurses</td><td>Fulham</td><td>2026-12-22</td></tr>
+<tr><td>BlueCare</td><td>Registered Nurse</td><td>Tallebudgera</td><td>2026-12-22</td></tr>
+<tr><td>Cabrini Health</td><td>Pharmacy Technician Grade 3</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Western Health</td><td>Registered Nurse - General Internal Medicine</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>RSL LifeCare</td><td>Registered Nurse</td><td>Page</td><td>2026-12-22</td></tr>
+<tr><td>Academic Jobs</td><td>Research Assistant In Epilepsy Genetics Research</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Anglicare</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Tasmanian State Service</td><td>Registered Nurse - Transition To Practice (midwife) (520723)</td><td>Smithton +3</td><td>2026-12-22</td></tr>
+<tr><td>VetPartners</td><td>Vet Nurse - Flemington Veterinary Hospital</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Queensland Health</td><td>Enrolled Nurse Advanced Skill - F0 Ward (orthopaedics And Rehabilitation)</td><td>Mackay</td><td>2026-12-22</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse</td><td>Brisbane - South</td><td>2026-12-22</td></tr>
+<tr><td>Greencross</td><td>Experienced Ecc Vet Nurse - Vrh Dandenong</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>CATHOLIC SCHOOLS PARRAMATTA DIOCESE Ltd</td><td>Job Title: Classroom & Learning Support</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Uniting AgeWell</td><td>Registered Nurses - Perm Part Time</td><td>Bendigo</td><td>2026-12-22</td></tr>
+<tr><td>Serco Asia Pacific</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Villa Maria Eastern Heights</td><td>Villa Maria</td><td>2026-12-22</td></tr>
+<tr><td>RoboFit</td><td>Physiotherapist – Shailer Park Qld, Australia Ft</td><td>Brisbane</td><td>2026-12-22</td></tr>
+<tr><td>Respect Group Limited</td><td>Registered Nurse</td><td>Coroneagh Park</td><td>2026-12-22</td></tr>
+<tr><td>Anglicare Central Queensland</td><td>Residential Support Worker</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Melbourne Health</td><td>Neuroimmunology Nurse - Clinical And Research</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Melbourne Health</td><td>Pharmacist - Inpatient & Ambulatory Services Grade 1/2</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Arcare</td><td>Personal Support Worker</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>East Grampians Health Service</td><td>Registered Nurse – Urgent Care Centre</td><td>Ararat</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse, Northern Nsw Cancer Institute - Lismore</td><td>Lismore +1</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Drug Court Registered Nurse (rn2-8/cns2) - Ppt (12hpw) - Parklea, Dillwynia And Metro</td><td>Sydney Olympic Park +2</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Full Time Temporary Registered Nurse - Anaesthetics/recovery</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Melbourne Health</td><td>Hvac & Mechanical Services Technician</td><td>Australia</td><td>2026-12-22</td></tr>
+<tr><td>Zinfra</td><td>Gas Service Technician</td><td>Greystanes +2</td><td>2026-12-22</td></tr>
+<tr><td>Frontline Recruitment Group</td><td>Technician $68k - $81k</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>BHP Group Ltd</td><td>Refrigeration Technician / Waio / Eastern Mines / Roster 7:7</td><td>Jimblebar</td><td>2026-12-22</td></tr>
+<tr><td>BHP INNOVATION Pty Ltd</td><td>Refrigeration Technician / Waio / Eastern Mines / Roster 7:7</td><td>Jimblebar</td><td>2026-12-22</td></tr>
+<tr><td>Orora Group</td><td>Maintenance Fitter Day</td><td>Adelaide</td><td>2026-12-22</td></tr>
+<tr><td>Rio Tinto</td><td>Electrical & Instrumentation Fitters</td><td>Gladstone</td><td>2026-12-22</td></tr>
+<tr><td>United Site Services</td><td>Utility Technician (cdl With Tanker Required)</td><td>Melbourne +1</td><td>2026-12-22</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Keilor Downs</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>GPC Pacific Asia</td><td>Customer Sales & Service - Repco Kalgoorlie - Casual</td><td>Kalgoorlie +1</td><td>2026-12-22</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 20h - Chadstone</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Petbarn</td><td>Casual Sales Assistant - Petbarn Ringwood</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Petbarn</td><td>Casual Sales Assistant - Petbarn Caulfield South</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Princess Polly</td><td>Casual Sales Associate Nsw & Qld</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Mt Kuring- Gai</td><td>Mount Kuring</td><td>2026-12-22</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 12h - Chadstone</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Connor</td><td>Connor Retail Assistant - Richmond, Nsw</td><td>Richmond +1</td><td>2026-12-22</td></tr>
+<tr><td>WA Government Jobs</td><td>Executive Assistant</td><td>Perth Metropolitan</td><td>2026-12-22</td></tr>
+<tr><td>Ritchie Bros.</td><td>Yard Coordinator (Townsville)</td><td>Townsville</td><td>2026-12-22</td></tr>
+<tr><td>National Workforce</td><td>Administrator Coordinator</td><td>Marsden Park</td><td>2026-12-22</td></tr>
+<tr><td>AusPost</td><td>Program Coordinator</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Ramelius Resources</td><td>Haulage Coordinator</td><td>Murchison +1</td><td>2026-12-22</td></tr>
+<tr><td>Deakin University</td><td>Project Coordinator</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>Alfred Health</td><td>Administration Assistant - Research</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>St Philip's College</td><td>Administration Assistant</td><td>Port Stephens</td><td>2026-12-22</td></tr>
+<tr><td>Jaeger-LeCoultre</td><td>Marketing & Communications Coordinator</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>397</td><td>Executive Assistant / Team Assistant</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Janison</td><td>Logistics Officer</td><td>Australia</td><td>2026-12-22</td></tr>
+<tr><td>BevChain</td><td>Am Supervisor</td><td>Melbourne</td><td>2026-12-22</td></tr>
+<tr><td>NSW Health</td><td>Bear Cottage Administation Assistant</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>UNSW</td><td>Executive Support Officer</td><td>Sydney</td><td>2026-12-22</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Administration Assistant</td><td>Canberra +2</td><td>2026-12-22</td></tr>
+<tr><td>UniLodge Living Group</td><td>Customer Service Coordinator</td><td>VIC</td><td>2026-12-22</td></tr>
+<tr><td>Fuse Recruitment</td><td>Administration Support - Customer Service</td><td>St Marys</td><td>2026-12-22</td></tr>
+<tr><td>Barwon Health</td><td>Administration Assistant, Ggq The Local, Colac</td><td>Geelong</td><td>2026-12-22</td></tr>
 </table>
