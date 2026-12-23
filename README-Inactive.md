@@ -15988,4 +15988,119 @@
 <tr><td>UniLodge Living Group</td><td>Customer Service Coordinator</td><td>VIC</td><td>2026-12-22</td></tr>
 <tr><td>Fuse Recruitment</td><td>Administration Support - Customer Service</td><td>St Marys</td><td>2026-12-22</td></tr>
 <tr><td>Barwon Health</td><td>Administration Assistant, Ggq The Local, Colac</td><td>Geelong</td><td>2026-12-22</td></tr>
+<tr><td>Small Animal Specialist Hospital</td><td>Sports Medicine & Rehabilitation Intern</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Small Animal Specialist Hospital</td><td>Medicine Internship</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Displayr</td><td>Software Engineers / Expressions Of Interest</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>FourQuarters Recruitment</td><td>It Support Analyst</td><td>Sydney +2</td><td>2026-12-23</td></tr>
+<tr><td>Singtel</td><td>Technical Specialist, Satellite Support</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Kong Inc.</td><td>Forward-deployed Engineer, Ai Gateway (apj)</td><td>Australia</td><td>2026-12-23</td></tr>
+<tr><td>Transport for NSW</td><td>Associate Reporting Analyst</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Armada</td><td>Ai Factory Customer Engineer</td><td>Australia</td><td>2026-12-23</td></tr>
+<tr><td>Chubb Ltd.</td><td>Compliance Analyst</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Ramsay Health Care</td><td>Business Analyst</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Bendigo Bank</td><td>Analyst, Data & Analytics</td><td>Australia</td><td>2026-12-23</td></tr>
+<tr><td>Bank of Queensland</td><td>Analyst - Business Bank</td><td>Perth</td><td>2026-12-23</td></tr>
+<tr><td>Bega Cheese</td><td>Inventory And Compliance Coordinator</td><td>Tatura</td><td>2026-12-23</td></tr>
+<tr><td>Computershare</td><td>Reconciliation Analyst</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Computershare UK</td><td>Reconciliation Analyst</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Frankston City Council</td><td>Landscape Compliance Officer</td><td>Frankston +2</td><td>2026-12-23</td></tr>
+<tr><td>City of Fremantle</td><td>Business Analyst</td><td>Perth</td><td>2026-12-23</td></tr>
+<tr><td>WA Government Jobs</td><td>Compliance Officer</td><td>Perth +1</td><td>2026-12-23</td></tr>
+<tr><td>Alfred Health</td><td>Project Business Analyst</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Hudson Global Resources (Aust)</td><td>Solution Delivery Analyst - (clinical)</td><td>Herston</td><td>2026-12-23</td></tr>
+<tr><td>Fuse Recruitment</td><td>Business Analyst</td><td>Sydney +1</td><td>2026-12-23</td></tr>
+<tr><td>Chubb</td><td>Claims Assurance And Governance Officer</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Chubb Ltd.</td><td>Claims Assurance And Governance Officer</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>The Treasury of Australia</td><td>Aps6 Compliance Officer</td><td>Canberra +1</td><td>2026-12-23</td></tr>
+<tr><td>Evolution Mining</td><td>Electrical Compliance Coordinator</td><td>Cloncurry</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Leongatha, Regional Vic / Sponsorship</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist - Full Time / 1.5h From Melbourne Cbd / Visa Sponsorship</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist: Msk, Sports Physio And Clinical Rehab</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist: Msk, Sports Rehab & Exercise-led Care</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>New Graduate / Early Career Physiotherapist / Private Practice</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist: Msk, Injury Rehab And Strength & Conditioning</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Private Practice</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Msk Physiotherapist / Full Time / Private Practice</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Ndis & Paediatric Allied Health</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Position With Sponsorship / Onshore Candidates Only</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Paediatrics</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Ramsay Health Care</td><td>Orthopaedic Registered Nurses</td><td>Brisbane</td><td>2026-12-23</td></tr>
+<tr><td>Ramsay Health Care</td><td>Registered Nurse - Oncology</td><td>Brisbane</td><td>2026-12-23</td></tr>
+<tr><td>Ramsay Health Care</td><td>Registered Nurse - Surgical Wards</td><td>Brisbane</td><td>2026-12-23</td></tr>
+<tr><td>Ramsay Health Care</td><td>Registered Nurses - Medical Wards</td><td>Brisbane</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Incentives Offered</td><td>Coonamble</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse (scrub / Scout), Perioperative Unit, Shellharbour Hospital</td><td>Shellharbour</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>St George Hospital - Registered Nurse - Cardiac Cath Lab - Permanent Full Time / Part Time</td><td>Kogarah +1</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse Cacp</td><td>Werris Creek +1</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse, Coronary Care Unit - Prince Of Wales Hospital</td><td>Randwick +1</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Mental Health Services</td><td>North Parramatta +1</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Multi-purpose Service - Casual</td><td>Portland +1</td><td>2026-12-23</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Emergency - Permanent/temporary Full/part Time - The Sutherland Hospital</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Headaches And Migraines</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Msk, Sports Rehab & Manual Therapy</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Msk And Sports Injury</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Private Practice / Dee Why And Mosman</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist (aged Care & Community) / Flexible Hours, Mon-fri</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Part Time Physiotherapist / Msk & Pilates</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist (oncology Rehab & Lymphoedema) / Part Time</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Msk Physiotherapist / Private Practice / Full Time</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Community Physio - Sydney Hills District</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Neuro Physiotherapist</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Full Time Or Part Time Physiotherapist / Head And Neck</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Msk And Clinical Pilates Physiotherapist</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Mediix</td><td>Community Physiotherapist - Proficient In Mandarin</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Healthcare Australia</td><td>Registered Nurse - Aod</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Calvary</td><td>Registered Nurse</td><td>Wagga Wagga +2</td><td>2026-12-23</td></tr>
+<tr><td>Tasmanian State Service</td><td>Registered Nurse - Midwife (521814l7)</td><td>Launceston +2</td><td>2026-12-23</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse - Collinsville Multi-purpose Health Service</td><td>Collinsville</td><td>2026-12-23</td></tr>
+<tr><td>Opal HealthCare</td><td>Part Time Maintenance Officer - Melbourne South Eastern Suburbs</td><td>Melbourne Vic +2</td><td>2026-12-23</td></tr>
+<tr><td>Daracon</td><td>Leading Hand - Crusher Maintenance Technician</td><td>Beresfield</td><td>2026-12-23</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Service Maintainer</td><td>Ipswich +2</td><td>2026-12-23</td></tr>
+<tr><td>Fortescue</td><td>Fixed Plant Mechanical Technician</td><td>Iron Bridge</td><td>2026-12-23</td></tr>
+<tr><td>GE Vernova</td><td>Field Service Engineer (electrician)</td><td>Brisbane</td><td>2026-12-23</td></tr>
+<tr><td>Yancoal Australia Ltd</td><td>Chpp - Technician Mechanical (dayshift)</td><td>Ulan</td><td>2026-12-23</td></tr>
+<tr><td>SRG Global Mining Services</td><td>Serviceperson</td><td>Goldfields</td><td>2026-12-23</td></tr>
+<tr><td>Eagers Automotive Ltd</td><td>Technician</td><td>Nundah +2</td><td>2026-12-23</td></tr>
+<tr><td>Green by Nature</td><td>Turf Maintenance Technician</td><td>Ravenhall</td><td>2026-12-23</td></tr>
+<tr><td>Grosvenor Engineering Group</td><td>Hvac Technician Western - South Western Sydney</td><td>Moorebank</td><td>2026-12-23</td></tr>
+<tr><td>Grosvenor Engineering Group</td><td>Hvac Technician Sydney Cbd - Commercial Highrise And Retail</td><td>Sydney CBD</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Newton</td><td>Newton</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Glynde</td><td>Glynde</td><td>2026-12-23</td></tr>
+<tr><td>DigiCert Inc</td><td>Associate Authentication Analyst - Vietnamese</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Warragul</td><td>Warragul</td><td>2026-12-23</td></tr>
+<tr><td>Taking Shape</td><td>Retail Sales Stylist - Mandurah</td><td>Australia</td><td>2026-12-23</td></tr>
+<tr><td>Taking Shape</td><td>Retail Sales Stylist - Myer Karrinyup</td><td>Australia</td><td>2026-12-23</td></tr>
+<tr><td>Nutrien Ltd</td><td>Sales Support Merchandise - Emerald</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Nutrien Ltd</td><td>Storeperson & Sales Support Merchandise - Warren, Nsw</td><td>Warren</td><td>2026-12-23</td></tr>
+<tr><td>adidas AG</td><td>Casual Retail Professional - Sydney Outlet Village, Liverpool Nsw</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Woolooware</td><td>Woolooware</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Auburn</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Repco Australia - A Division of GPC Asia Pacific</td><td>Customer Sales & Service - Repco Kalgoorlie - Casual</td><td>Kalgoorlie +1</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Lane Cove</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>Harris Farm Markets</td><td>Casual Shop Assistant - Manly</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Coffs Harbour</td><td>Coffs Harbour</td><td>2026-12-23</td></tr>
+<tr><td>Nude Lucy</td><td>Sales Assistant / Chadstone</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Winston Hills</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>WA Government Jobs</td><td>Executive Assistant</td><td>Perth Metropolitan</td><td>2026-12-23</td></tr>
+<tr><td>TeamKids</td><td>Oshc Assistant Coordinator (2ic) Skye Vic / Teamkids</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>TeamKids</td><td>Oshc Assistant Coordinator (2ic) Croydon Vic / Teamkids</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>TeamKids</td><td>Oshc Assistant Coordinator (2ic) Cranbourne West Vic / Teamkids</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Griffith University</td><td>Project Coordinator (erp Program)</td><td>Nathan</td><td>2026-12-23</td></tr>
+<tr><td>BHP Group Ltd</td><td>Lifting Coordinator / Port Hedland 8&amp;6 Fifo</td><td>Port Hedland</td><td>2026-12-23</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>Administration Assistant -neurodiversity Education Health Collaborative (nehco) - 3d Health</td><td>Adelaide</td><td>2026-12-23</td></tr>
+<tr><td>North Metropolitan Health Service</td><td>Executive Assistant</td><td>Perth Metropolitan</td><td>2026-12-23</td></tr>
+<tr><td>397</td><td>Administration Assistant</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>NT Government</td><td>Professional Assistant Witness Assistance Services</td><td>Darwin</td><td>2026-12-23</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Administration Assistant</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>The TJX Companies, Inc</td><td>Group Executive Assistant</td><td>Sydney</td><td>2026-12-23</td></tr>
+<tr><td>SYC</td><td>Executive Assistant To The Board</td><td>Kent Town</td><td>2026-12-23</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Heatley, Townsville Administration Assistant Qld 4814</td><td>Townsville</td><td>2026-12-23</td></tr>
+<tr><td>Goodstart Early Learning Ltd</td><td>Albany Creek, Brisbane Administration Assistant Qld 4035</td><td>Brisbane</td><td>2026-12-23</td></tr>
+<tr><td>Catholic Archdiocese of Melbourne</td><td>Project Coordinator</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Victorian Aboriginal Child and Community Agency</td><td>Executive Assistant</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Central Queensland University</td><td>Facilities Coordinator</td><td>Gladstone</td><td>2026-12-23</td></tr>
+<tr><td>BHP</td><td>Lifting Coordinator / Port Hedland 8&6 Fifo</td><td>Port Hedland</td><td>2026-12-23</td></tr>
+<tr><td>RMIT University</td><td>Coordinator Technical Operations - Trash</td><td>Melbourne</td><td>2026-12-23</td></tr>
+<tr><td>Galderma</td><td>Executive Assistant / Management-assistenz (m/w/d)</td><td>Wien +1</td><td>2026-12-23</td></tr>
 </table>
