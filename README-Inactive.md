@@ -16103,4 +16103,80 @@
 <tr><td>BHP</td><td>Lifting Coordinator / Port Hedland 8&6 Fifo</td><td>Port Hedland</td><td>2026-12-23</td></tr>
 <tr><td>RMIT University</td><td>Coordinator Technical Operations - Trash</td><td>Melbourne</td><td>2026-12-23</td></tr>
 <tr><td>Galderma</td><td>Executive Assistant / Management-assistenz (m/w/d)</td><td>Wien +1</td><td>2026-12-23</td></tr>
+<tr><td>Mandarin Oriental Hotel Group</td><td>Culinary Intern</td><td>Australia</td><td>2026-12-24</td></tr>
+<tr><td>Small Animal Specialist Hospital</td><td>Data Analyst</td><td>Unknown +1</td><td>2026-12-24</td></tr>
+<tr><td>Delaware North</td><td>Gaming And Data Analyst, Mindil Beach Casino Resort</td><td>Darwin</td><td>2026-12-24</td></tr>
+<tr><td>Kong Inc.</td><td>Ai Evangelist - Apj</td><td>Australia</td><td>2026-12-24</td></tr>
+<tr><td>Moore Australia</td><td>Graduate Accountant</td><td>Brisbane</td><td>2026-12-24</td></tr>
+<tr><td>Queensland Country Bank</td><td>Business Banking Analyst</td><td>Townsville</td><td>2026-12-24</td></tr>
+<tr><td>Accenture</td><td>Business Analyst</td><td>Brisbane +1</td><td>2026-12-24</td></tr>
+<tr><td>Kit</td><td>Fraud And Scams Analyst</td><td>Sydney Cbd Area</td><td>2026-12-24</td></tr>
+<tr><td>Prysmian Group</td><td>Treasury Acocuntant</td><td>Liverpool +1</td><td>2026-12-24</td></tr>
+<tr><td>Ertech</td><td>Procurement & Compliance Officer</td><td>Perth +2</td><td>2026-12-24</td></tr>
+<tr><td>Crowe</td><td>Auditor</td><td>Canberra</td><td>2026-12-24</td></tr>
+<tr><td>Chubb</td><td>Claims Business Analyst</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Chubb Ltd.</td><td>Claims Business Analyst</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Chubb</td><td>Compliance Analyst</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Bolton Clarke</td><td>Registered Nurse</td><td>Adelaide Hills +2</td><td>2026-12-24</td></tr>
+<tr><td>Respect Group Limited</td><td>Registered Nurse</td><td>Alcheringa</td><td>2026-12-24</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse - Esk Hospital</td><td>Esk +1</td><td>2026-12-24</td></tr>
+<tr><td>UNSW</td><td>Research Associate (level A) – Molecular Diagnostics/biosensing Applications</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Western District Health Service</td><td>Registered Nurse - Planned Surgery</td><td>Brisbane</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Surgical Nurse Bank - Permanent/temporary Full Time/part Time - The Sutherland Hospital</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Medical Nurse Bank - Permanent/temporary Full Time/part Time - The Sutherland Hospital</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Acute Medical</td><td>Kingswood</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Respiratory</td><td>Kingswood</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Cardiology</td><td>Kingswood +1</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - General Surgery</td><td>Kingswood +1</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Plastics /vascular/ortho</td><td>Kingswood +1</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Blacktown Emergency Department</td><td>Blacktown</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Burns Surgical Inpatient Unit</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse</td><td>Maitland +2</td><td>2026-12-24</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Diagnostic Radiology</td><td>Campersdown</td><td>2026-12-24</td></tr>
+<tr><td>Ozcare</td><td>Registered Nurse - Community Care</td><td>Maroochydore</td><td>2026-12-24</td></tr>
+<tr><td>BlueCare</td><td>Registered Nurse</td><td>Townsville City</td><td>2026-12-24</td></tr>
+<tr><td>Estia Health</td><td>Registered Nurse / Casual</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>The University of Melbourne</td><td>Research Assistant In Epilepsy Genetics Research</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>University of Melbourne</td><td>Research Assistant In Epilepsy Genetics Research</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Anglicare Sydney</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>ANGLICARE</td><td>Pastoral Carer</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Bodycare Workplace Solutions</td><td>Physiotherapist / Onsite Injury Prevention</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Holy Cross Kincumber</td><td>Kincumber</td><td>2026-12-24</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Randwick</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Southern Crosscare Inc</td><td>Registered Nurse - Merrylands / J.w.a</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Nexus Hospitals</td><td>Perioperative Registered Nurse Anaesthetics - Part-time</td><td>Albury</td><td>2026-12-24</td></tr>
+<tr><td>Epworth HealthCare</td><td>Registered Nurse - Cath Lab</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Serco Asia Pacific</td><td>Mental Health Rn</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>WA Government Jobs</td><td>Registered Nurse - Koorliny Mort</td><td>Perth Metropolitan</td><td>2026-12-24</td></tr>
+<tr><td>Henderson Healthcare</td><td>Up To $85am - Mental Health Registered Nurses - Rural Qld Health Contracts!</td><td>Australia</td><td>2026-12-24</td></tr>
+<tr><td>Achieve Australia</td><td>Registered Nurse</td><td>Sydney +2</td><td>2026-12-24</td></tr>
+<tr><td>Serco Asia Pacific</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>sustainhr</td><td>Mental Health Registered Nurse / Permanent Full-time / Hurstville Nsw</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist - Women's Health & Strength/performance Rehab</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>skillpooltalent</td><td>Security Technician (fifo)</td><td>Australia</td><td>2026-12-24</td></tr>
+<tr><td>North Memorial Health</td><td>Maintenance Engineer</td><td>Robbinsdale</td><td>2026-12-24</td></tr>
+<tr><td>RSA Contractors</td><td>Maintenance Technician – Mobile Camps & Projects</td><td>Queensland</td><td>2026-12-24</td></tr>
+<tr><td>ASI Solutions</td><td>Field Service Technician</td><td>Victoria 3170</td><td>2026-12-24</td></tr>
+<tr><td>Caterpillar Inc.</td><td>Field Service Representative, Early Talent (gas Turbines)</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Frontline Recruitment Group</td><td>Territory Service Technician- South Australia</td><td>South Australia</td><td>2026-12-24</td></tr>
+<tr><td>Grosvenor Engineering Group</td><td>Hvac Technician</td><td>South Australia</td><td>2026-12-24</td></tr>
+<tr><td>Lockheed Martin</td><td>Southpan Ground Systems Field Service Engineer</td><td>Adelaide</td><td>2026-12-24</td></tr>
+<tr><td>Core Talent</td><td>Field Service Fitter</td><td>Darra</td><td>2026-12-24</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Mildura</td><td>Mildura</td><td>2026-12-24</td></tr>
+<tr><td>Mountain Warehouse</td><td>Casual Retail Sales Assistant</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>C!NC Hotels</td><td>Coogee Bay Hotel – Bottle Shop Attendant</td><td>Sydney</td><td>2026-12-24</td></tr>
+<tr><td>Fantastic Furniture</td><td>Part Time Retail Team Member Warehouse - Mornington</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Lockheed Martin</td><td>Warehouse Officer - Level 3</td><td>Oakey</td><td>2026-12-24</td></tr>
+<tr><td>DECJUBA</td><td>Casual Retail Assistant / Hobart</td><td>Hobart +2</td><td>2026-12-24</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Kilkenny</td><td>Kilkenny</td><td>2026-12-24</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Kotara</td><td>Kotara</td><td>2026-12-24</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Administration Assistant-rehab At Home</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>University of Sydney</td><td>Executive Support Assistant - Targeted</td><td>Darlington Campus</td><td>2026-12-24</td></tr>
+<tr><td>Northeast Health Wangaratta</td><td>Administration Assistant - Dental Service</td><td>Wangaratta</td><td>2026-12-24</td></tr>
+<tr><td>ActiveRecruitment</td><td>Incorporation Project Coordinator - Fixed-term Contract / Marsden Park</td><td>Marsden Park</td><td>2026-12-24</td></tr>
+<tr><td>Computershare UK</td><td>Project Coordinator</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>Computershare</td><td>Project Coordinator</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>TeamKids</td><td>Oshc Assistant Coordinator (2ic) Clyde North Vic / Teamkids</td><td>Melbourne</td><td>2026-12-24</td></tr>
 </table>
