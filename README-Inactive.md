@@ -16179,4 +16179,74 @@
 <tr><td>Computershare UK</td><td>Project Coordinator</td><td>Melbourne</td><td>2026-12-24</td></tr>
 <tr><td>Computershare</td><td>Project Coordinator</td><td>Melbourne</td><td>2026-12-24</td></tr>
 <tr><td>TeamKids</td><td>Oshc Assistant Coordinator (2ic) Clyde North Vic / Teamkids</td><td>Melbourne</td><td>2026-12-24</td></tr>
+<tr><td>VetPartners</td><td>Medicine Intern</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>HUB24 Limited</td><td>Associate Software Engineer</td><td>Sydney</td><td>2026-12-25</td></tr>
+<tr><td>NT Government</td><td>Reporting Analyst</td><td>Darwin</td><td>2026-12-25</td></tr>
+<tr><td>Westpac Group</td><td>Ai Scientist</td><td>Australia</td><td>2026-12-25</td></tr>
+<tr><td>Saputo Inc</td><td>Automation Engineer</td><td>Leongatha</td><td>2026-12-25</td></tr>
+<tr><td>CPB Contractors</td><td>Accountant</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>BevChain</td><td>National Inventory Business Analyst</td><td>Kemps Creek</td><td>2026-12-25</td></tr>
+<tr><td>Gunnedah Shire Council</td><td>Compliance Officer - Community Safety (12 Months Fixed Term)</td><td>Gunnedah</td><td>2026-12-25</td></tr>
+<tr><td>APM</td><td>Audit & Compliance Officer</td><td>Sydney</td><td>2026-12-25</td></tr>
+<tr><td>Serco Asia Pacific</td><td>Contract And Compliance Officer</td><td>Wooroloo +1</td><td>2026-12-25</td></tr>
+<tr><td>Caterpillar UK</td><td>Accountant</td><td>Tucson +1</td><td>2026-12-25</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Drug & Alcohol Services - St George</td><td>Kogarah</td><td>2026-12-25</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Hith</td><td>Newcastle</td><td>2026-12-25</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Healthy At Home</td><td>Newcastle +1</td><td>2026-12-25</td></tr>
+<tr><td>Opal HealthCare</td><td>Registered Nurse - Springwood Terrace Care Community</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Integral Diagnostics (IDX Group)</td><td>Registered Nurse</td><td>Maroochydore</td><td>2026-12-25</td></tr>
+<tr><td>West Gippsland Healthcare Group</td><td>Registered Nurse Perioperative Services</td><td>Warragul</td><td>2026-12-25</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Catholic Healthcare In Bathurst</td><td>Bathurst</td><td>2026-12-25</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Holy Spirit Dubbo</td><td>Holy Spirit Dubbo</td><td>2026-12-25</td></tr>
+<tr><td>Estia Health</td><td>Registered Nurse</td><td>Adelaide</td><td>2026-12-25</td></tr>
+<tr><td>RMIT</td><td>Casual - Research Assistant</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Wirraka Maya Health Service Aboriginal Corporation</td><td>Registered Nurse</td><td>Western Australia 6722</td><td>2026-12-25</td></tr>
+<tr><td>Wirraka Maya Health Service Aboriginal Corporation</td><td>Registered Nurse (phc)</td><td>Western Australia 6722</td><td>2026-12-25</td></tr>
+<tr><td>Uniting</td><td>Registered Nurse</td><td>Crookwell</td><td>2026-12-25</td></tr>
+<tr><td>Parkdale Aged Care</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>ForHealth Group</td><td>Registered Nurse</td><td>Surfcoast +1</td><td>2026-12-25</td></tr>
+<tr><td>Parkdale Aged Care</td><td>Registered Nurse - Night Duty</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Neurosciences</td><td>Clayton +2</td><td>2026-12-25</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Emergency Department</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Respiratory</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Ramsay Health Care</td><td>Physiotherapist - Pelvic Health</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Uniting AgeWell</td><td>Registered Nurse Level 2 - Fixed Term PPT Sun to Tue PM Roster</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Henderson Healthcare</td><td>Registered Nurse Casual Pool</td><td>Australia</td><td>2026-12-25</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist: Msk, Neuro And Rehab</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Gold Coast</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist / Established Private Practice / Full-time</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Mediix</td><td>Full-time Physiotherapist / Msk, Sports And Integrated Care</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Mediix</td><td>Ndis Physiotherapist (paediatrics, Mobility & Assistive Technology) / Brisbane</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Mediix</td><td>Msk Physiotherapist</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Arcare</td><td>Registered Nurse</td><td>Brisbane</td><td>2026-12-25</td></tr>
+<tr><td>Bendigo Health</td><td>Registered Nurse</td><td>Bendigo +2</td><td>2026-12-25</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Arcare</td><td>Personal Support Worker</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>Registered Nurse - Recovery & Anaesthetics</td><td>Adelaide</td><td>2026-12-25</td></tr>
+<tr><td>The Royal Women’s Hospital</td><td>Job Title: Registered Nurse/midwife 1</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>397</td><td>Registered Nurse</td><td>Elizabeth Lodge</td><td>2026-12-25</td></tr>
+<tr><td>Care Connect</td><td>Home Care Support Worker - Ringwood Area</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Solar Turbines</td><td>Field Service Representative, Early Talent (gas Turbines)</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Konecranes</td><td>Technician (electrical)</td><td>Perth</td><td>2026-12-25</td></tr>
+<tr><td>NBN (National Broadband Network)</td><td>Customer Field Technician / Ipswich</td><td>Ipswich</td><td>2026-12-25</td></tr>
+<tr><td>Jaguar Land Rover</td><td>Mobile Service Technician</td><td>Wacol</td><td>2026-12-25</td></tr>
+<tr><td>Dixon Appointments</td><td>Graduate Maintenance Technician</td><td>Carlton VIC +2</td><td>2026-12-25</td></tr>
+<tr><td>BlueCare</td><td>Shop Assistant</td><td>Sydney</td><td>2026-12-25</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Casey Central (narre Warren South)</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>CONNOR</td><td>Connor Retail Assistant - Warringah Mall, Nsw</td><td>Warringah Mall +1</td><td>2026-12-25</td></tr>
+<tr><td>CONNOR</td><td>Connor Retail Assistant - Warriewood, Nsw</td><td>Warriewood +1</td><td>2026-12-25</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Bankstown Airport</td><td>Bankstown Aerodrome</td><td>2026-12-25</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Eastgardens</td><td>Eastgardens</td><td>2026-12-25</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Eastlakes</td><td>Sydney</td><td>2026-12-25</td></tr>
+<tr><td>Richemont</td><td>Sales Associate - Chadstone</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Repco Australia - A Division of GPC Asia Pacific</td><td>Customer Sales & Service - Repco Roxburgh Park - Full Time</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - St Marys</td><td>Saint Marys</td><td>2026-12-25</td></tr>
+<tr><td>Taking Shape</td><td>Retail Sales Stylist - Bendigo</td><td>Bendigo +2</td><td>2026-12-25</td></tr>
+<tr><td>Great Southern Grammar</td><td>Relief Administration Assistants</td><td>Albany</td><td>2026-12-25</td></tr>
+<tr><td>TFE Hotels</td><td>Logistics Officer</td><td>Pentridge</td><td>2026-12-25</td></tr>
+<tr><td>SYC</td><td>Employment Administration Assistant - Narre Warren</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>Jet Aviation Defence</td><td>Administration Assistant</td><td>Sale</td><td>2026-12-25</td></tr>
+<tr><td>C&K Association</td><td>Administration Assistant</td><td>Moranbah</td><td>2026-12-25</td></tr>
+<tr><td>CAR Group</td><td>Executive Assistant To The Ceo</td><td>Melbourne</td><td>2026-12-25</td></tr>
 </table>
