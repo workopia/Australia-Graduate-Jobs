@@ -16249,4 +16249,18 @@
 <tr><td>Jet Aviation Defence</td><td>Administration Assistant</td><td>Sale</td><td>2026-12-25</td></tr>
 <tr><td>C&K Association</td><td>Administration Assistant</td><td>Moranbah</td><td>2026-12-25</td></tr>
 <tr><td>CAR Group</td><td>Executive Assistant To The Ceo</td><td>Melbourne</td><td>2026-12-25</td></tr>
+<tr><td>BaptistCare NSW & ACT</td><td>Workforce Data Quality Analyst</td><td>Norwest</td><td>2026-12-26</td></tr>
+<tr><td>IBM</td><td>Graduate/Associate Business Transformation Consultant-Enterprise Strategy</td><td>Sydney</td><td>2026-12-26</td></tr>
+<tr><td>Housing Australia</td><td>Business Analyst</td><td>Sydney</td><td>2026-12-26</td></tr>
+<tr><td>Benetas</td><td>Dm - Test Only - Personal Care Worker</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>The Royal Children’s Hospital Melbourne</td><td>Retrieval Nurse - Neonatal Or Paediatric</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Primary & Community Health - Incentives Offered</td><td>Peak Hill</td><td>2026-12-26</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Operating Theatres</td><td>Bathurst</td><td>2026-12-26</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Nurse Reliever</td><td>Bathurst</td><td>2026-12-26</td></tr>
+<tr><td>NSW Health</td><td>Casual Registered Nurse - Emergency Department</td><td>Auburn +1</td><td>2026-12-26</td></tr>
+<tr><td>Pratt Miller</td><td>Field Service Coordinator</td><td>Eagle Farm</td><td>2026-12-26</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Hampton Park</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Melbourne Health</td><td>Administration Assistant</td><td>Australia</td><td>2026-12-26</td></tr>
+<tr><td>Melbourne Health</td><td>Casual Administration Assistant - Grade 1</td><td>Melbourne</td><td>2026-12-26</td></tr>
+<tr><td>Accent Group Limited</td><td>Team Assistant - Accent Brands</td><td>Sydney</td><td>2026-12-26</td></tr>
 </table>
