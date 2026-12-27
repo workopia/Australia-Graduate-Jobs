@@ -16263,4 +16263,6 @@
 <tr><td>Melbourne Health</td><td>Administration Assistant</td><td>Australia</td><td>2026-12-26</td></tr>
 <tr><td>Melbourne Health</td><td>Casual Administration Assistant - Grade 1</td><td>Melbourne</td><td>2026-12-26</td></tr>
 <tr><td>Accent Group Limited</td><td>Team Assistant - Accent Brands</td><td>Sydney</td><td>2026-12-26</td></tr>
+<tr><td>Exant Advisory</td><td>Student/graduate Accountant – (korean Speaking)</td><td>Brisbane</td><td>2026-12-27</td></tr>
+<tr><td>Scope Australia</td><td>Advanced Disability Support Worker (ddso2a)</td><td>Melbourne</td><td>2026-12-27</td></tr>
 </table>
