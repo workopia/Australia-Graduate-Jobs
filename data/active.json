@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-27",
- "count": 668,
+ "asOf": "2026-12-28",
+ "count": 667,
  "jobs": {
   "6a1704a4f18b801597d806957d92cf53": {
    "id": "6a1704a4f18b801597d806957d92cf53",
@@ -1040,6 +1040,12 @@
    "role": "Graduate Performance Analyst",
    "location": "Hoxton Park"
   },
+  "b94db07933904c3d7722a3f0d5167442": {
+   "id": "b94db07933904c3d7722a3f0d5167442",
+   "company": "Kmart Australia",
+   "role": "Data & Insights Analyst",
+   "location": "Chadstone"
+  },
   "0813b82ef765a41d5bbe0c889f530533": {
    "id": "0813b82ef765a41d5bbe0c889f530533",
    "company": "Delivery Centric",
@@ -1514,12 +1520,6 @@
    "role": "Junior Data Analyst (m/f/d) For Market Strategy (part-time 20h/week)",
    "location": "Vienna +1"
   },
-  "fe5b6c278ca74d57845f7163d104e3fa": {
-   "id": "fe5b6c278ca74d57845f7163d104e3fa",
-   "company": "BaptistCare",
-   "role": "Workforce Data Quality Analyst",
-   "location": "Norwest"
-  },
   "7f5945e94cf2825d7bf9ee868ec2dbf6": {
    "id": "7f5945e94cf2825d7bf9ee868ec2dbf6",
    "company": "Programmed / PERSOLKELLY",
@@ -1531,12 +1531,6 @@
    "company": "Cummins",
    "role": "2027 Undergraduate Project Analyst Internship (supply Chain)",
    "location": "Melbourne"
-  },
-  "7995adc8f67e6445429b55befb33aed2": {
-   "id": "7995adc8f67e6445429b55befb33aed2",
-   "company": "TikTok",
-   "role": "Business Strategy & Analysis Project Intern (gbs) - 2026 Start",
-   "location": "Sydney"
   },
   "ea4d956e04f1c11a4ff95634f812135e": {
    "id": "ea4d956e04f1c11a4ff95634f812135e",
@@ -2090,6 +2084,48 @@
    "role": "Farm Assurance Auditors (bva) - Regional Northern Nsw",
    "location": "Sydney +8"
   },
+  "ae8679a356f07fe77a86bf732186cc6d": {
+   "id": "ae8679a356f07fe77a86bf732186cc6d",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Incentives Offered",
+   "location": "Barraba"
+  },
+  "bcc20e3cf9669b76d3cc5d72c385b845": {
+   "id": "bcc20e3cf9669b76d3cc5d72c385b845",
+   "company": "NSW Health",
+   "role": "Mental Health Professional - Registered Nurse",
+   "location": "Sydney"
+  },
+  "262d6d43971eae7cced62ad40a0d8ae1": {
+   "id": "262d6d43971eae7cced62ad40a0d8ae1",
+   "company": "NSW Health",
+   "role": "Registered Nurse - Newborn Care",
+   "location": "Auburn"
+  },
+  "5e47585a9bb13185cced64e1ec05f462": {
+   "id": "5e47585a9bb13185cced64e1ec05f462",
+   "company": "NSW Health",
+   "role": "Registered Nurse, Inpatient Mental Health - Esmhs",
+   "location": "Sydney"
+  },
+  "2e13d9eebd13f7f408b70a2bcea87032": {
+   "id": "2e13d9eebd13f7f408b70a2bcea87032",
+   "company": "NSW Health",
+   "role": "Cclhd- Transition To Specialty Practice Registered Nurse Cardiac Services",
+   "location": "Sydney"
+  },
+  "e309d112c73bca11904b74634ced2c75": {
+   "id": "e309d112c73bca11904b74634ced2c75",
+   "company": "NSW Health",
+   "role": "Physiotherapist",
+   "location": "Sydney"
+  },
+  "dd444fc528b0f16b5cc33224aeffa4f8": {
+   "id": "dd444fc528b0f16b5cc33224aeffa4f8",
+   "company": "Northern Beaches Hospital",
+   "role": "Advanced Practice Physiotherapist, Emergency Department",
+   "location": "Sydney"
+  },
   "c1435fe470bbfcd045cf16ffe1308aa1": {
    "id": "c1435fe470bbfcd045cf16ffe1308aa1",
    "company": "Western Health",
@@ -2527,48 +2563,6 @@
    "company": "Epworth HealthCare",
    "role": "Registered Nurse - Cath Lab",
    "location": "Melbourne"
-  },
-  "92865b37752a0be5dd14d1b81be77015": {
-   "id": "92865b37752a0be5dd14d1b81be77015",
-   "company": "VMCH",
-   "role": "Registered Nurse",
-   "location": "Melbourne"
-  },
-  "b85ed10b9fbe62ecd6e28551831aaecf": {
-   "id": "b85ed10b9fbe62ecd6e28551831aaecf",
-   "company": "Arcare",
-   "role": "Physiotherapist",
-   "location": "Brisbane"
-  },
-  "2eb734cde7a55e66aeece4bce5397d67": {
-   "id": "2eb734cde7a55e66aeece4bce5397d67",
-   "company": "The Royal Women’s Hospital",
-   "role": "Job Title: Registered Nurse/midwife",
-   "location": "Melbourne"
-  },
-  "b5a1db92fbbec5fc43da216478bbab0d": {
-   "id": "b5a1db92fbbec5fc43da216478bbab0d",
-   "company": "Western Health",
-   "role": "Registered Nurse - Chemotherapy Day Unit",
-   "location": "Melbourne"
-  },
-  "803fe63a8ff87088b067c15d0d00cc39": {
-   "id": "803fe63a8ff87088b067c15d0d00cc39",
-   "company": "Western Health",
-   "role": "Physiotherapist - Grade 2 (gem At Home)",
-   "location": "Melbourne"
-  },
-  "170e8da0e1495c6199c4bd63b9c8aa4f": {
-   "id": "170e8da0e1495c6199c4bd63b9c8aa4f",
-   "company": "Benetas",
-   "role": "Registered Nurse - St George's",
-   "location": "Melbourne"
-  },
-  "c34f2b23938ef9ecbb9bea6fe021c947": {
-   "id": "c34f2b23938ef9ecbb9bea6fe021c947",
-   "company": "Calvary",
-   "role": "Registered Nurse",
-   "location": "Sydney"
   },
   "bfd51066dace0cc50cf133be6d374c93": {
    "id": "bfd51066dace0cc50cf133be6d374c93",
@@ -3530,6 +3524,12 @@
    "role": "Retail Assistant - Eden Rise",
    "location": "Melbourne"
   },
+  "751a1d7708e68eeb997ed4bbe48ba3d4": {
+   "id": "751a1d7708e68eeb997ed4bbe48ba3d4",
+   "company": "ASC",
+   "role": "Project Coordinator",
+   "location": "Henderson +1"
+  },
   "95fab6727c91f1758a82480101e41d18": {
    "id": "95fab6727c91f1758a82480101e41d18",
    "company": "Melbourne Health",
@@ -4003,12 +4003,6 @@
    "company": "Central Adelaide Local Health Network",
    "role": "Podiatry Administrative Assistant",
    "location": "Adelaide Metro Southern"
-  },
-  "94a05b1440d8f827215c936047d7c15b": {
-   "id": "94a05b1440d8f827215c936047d7c15b",
-   "company": "Southern Cross Austereo",
-   "role": "Receptionist & Administration Assistant",
-   "location": "Brisbane"
   }
  }
 }

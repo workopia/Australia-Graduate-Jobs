@@ -16265,4 +16265,14 @@
 <tr><td>Accent Group Limited</td><td>Team Assistant - Accent Brands</td><td>Sydney</td><td>2026-12-26</td></tr>
 <tr><td>Exant Advisory</td><td>Student/graduate Accountant – (korean Speaking)</td><td>Brisbane</td><td>2026-12-27</td></tr>
 <tr><td>Scope Australia</td><td>Advanced Disability Support Worker (ddso2a)</td><td>Melbourne</td><td>2026-12-27</td></tr>
+<tr><td>BaptistCare</td><td>Workforce Data Quality Analyst</td><td>Norwest</td><td>2026-12-28</td></tr>
+<tr><td>TikTok</td><td>Business Strategy & Analysis Project Intern (gbs) - 2026 Start</td><td>Sydney</td><td>2026-12-28</td></tr>
+<tr><td>VMCH</td><td>Registered Nurse</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Arcare</td><td>Physiotherapist</td><td>Brisbane</td><td>2026-12-28</td></tr>
+<tr><td>The Royal Women’s Hospital</td><td>Job Title: Registered Nurse/midwife</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Western Health</td><td>Registered Nurse - Chemotherapy Day Unit</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Western Health</td><td>Physiotherapist - Grade 2 (gem At Home)</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Benetas</td><td>Registered Nurse - St George's</td><td>Melbourne</td><td>2026-12-28</td></tr>
+<tr><td>Calvary</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-28</td></tr>
+<tr><td>Southern Cross Austereo</td><td>Receptionist & Administration Assistant</td><td>Brisbane</td><td>2026-12-28</td></tr>
 </table>
