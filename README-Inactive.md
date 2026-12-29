@@ -16275,4 +16275,35 @@
 <tr><td>Benetas</td><td>Registered Nurse - St George's</td><td>Melbourne</td><td>2026-12-28</td></tr>
 <tr><td>Calvary</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-28</td></tr>
 <tr><td>Southern Cross Austereo</td><td>Receptionist & Administration Assistant</td><td>Brisbane</td><td>2026-12-28</td></tr>
+<tr><td>TikTok</td><td>Algorithm Engineer Project Intern (tiktok Live Revenue) - 2027 Start - Project Intern (tiktok Global Live) - 2027 Start</td><td>Sydney</td><td>2026-12-29</td></tr>
+<tr><td>Moore</td><td>2027 Graduate Accountant</td><td>Brisbane</td><td>2026-12-29</td></tr>
+<tr><td>NSW Health</td><td>Child And Family Health Registered Nurse</td><td>Castle Hill +2</td><td>2026-12-29</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Hospital In The Home</td><td>Sydney</td><td>2026-12-29</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse (medical) (bundaberg)</td><td>Bundaberg</td><td>2026-12-29</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse (putting Queensland Kids First) - Moranbah Hospital</td><td>Moranbah</td><td>2026-12-29</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse - Coronary Care Unit</td><td>Mackay</td><td>2026-12-29</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse Or Registered Midwife (hervey Bay)</td><td>Hervey Bay</td><td>2026-12-29</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse - Maleny Soldiers Memorial Hospital</td><td>Maleny</td><td>2026-12-29</td></tr>
+<tr><td>Ozcare</td><td>Registered Nurse - Residential Care</td><td>Ayr</td><td>2026-12-29</td></tr>
+<tr><td>Bolton Clarke</td><td>Registered Nurse</td><td>Maroochydore</td><td>2026-12-29</td></tr>
+<tr><td>True Relationships & Reproductive Health</td><td>Registered Nurse</td><td>Clinic • Ipswich</td><td>2026-12-29</td></tr>
+<tr><td>Tasmanian State Service</td><td>Registered Nurse - Clinical Coach (526576l3)</td><td>Burnie</td><td>2026-12-29</td></tr>
+<tr><td>Tasmanian State Service</td><td>Registered Nurse - Community Mental Health (519775)</td><td>Launceston</td><td>2026-12-29</td></tr>
+<tr><td>Tasmanian State Service</td><td>Registered Nurse - Rehabilitation (530483)</td><td>South</td><td>2026-12-29</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - St Joseph's Coffs Harbour</td><td>Coffs Harbour</td><td>2026-12-29</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - General Medicine (palliative) - Dandenong</td><td>Melbourne</td><td>2026-12-29</td></tr>
+<tr><td>Monash Health</td><td>Registered Nurse - Nursing</td><td>Melbourne</td><td>2026-12-29</td></tr>
+<tr><td>Respect Group Limited</td><td>Registered Nurse</td><td>Newstead</td><td>2026-12-29</td></tr>
+<tr><td>RMIT</td><td>Casual Sessional: Physiotherapy</td><td>Melbourne</td><td>2026-12-29</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Personal Care Assistant</td><td>Melbourne</td><td>2026-12-29</td></tr>
+<tr><td>TLC Healthcare</td><td>General Practice Registered Nurse</td><td>Melbourne</td><td>2026-12-29</td></tr>
+<tr><td>Lifeblood</td><td>Registered Nurse - Greenslopes Mall Donor Centre</td><td>Greenslopes +2</td><td>2026-12-29</td></tr>
+<tr><td>Lifeblood</td><td>Registered Nurse - Hervey Bay Donor Centre</td><td>Hervey Bay</td><td>2026-12-29</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>2027 Nursing Recruitment Campaign - Limestone Coast</td><td>Mount Gambier +6</td><td>2026-12-29</td></tr>
+<tr><td>Epworth HealthCare</td><td>Registered Nurse - Cath Lab</td><td>Melbourne</td><td>2026-12-29</td></tr>
+<tr><td>Respect Group Limited</td><td>Administration Assistant</td><td>Gunnedah</td><td>2026-12-29</td></tr>
+<tr><td>Qube Holdings</td><td>R&d Clerk/administrative Assistant</td><td>Port Of Brisbane</td><td>2026-12-29</td></tr>
+<tr><td>Resthaven</td><td>Administration Assistant Community Services</td><td>Limestone Coast</td><td>2026-12-29</td></tr>
+<tr><td>Contour Education</td><td>Campus Experience Coordinator - Parramatta</td><td>Sydney</td><td>2026-12-29</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>Podiatry Administrative Assistant</td><td>Adelaide Metro Southern</td><td>2026-12-29</td></tr>
 </table>
