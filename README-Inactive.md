@@ -16306,4 +16306,65 @@
 <tr><td>Resthaven</td><td>Administration Assistant Community Services</td><td>Limestone Coast</td><td>2026-12-29</td></tr>
 <tr><td>Contour Education</td><td>Campus Experience Coordinator - Parramatta</td><td>Sydney</td><td>2026-12-29</td></tr>
 <tr><td>Central Adelaide Local Health Network</td><td>Podiatry Administrative Assistant</td><td>Adelaide Metro Southern</td><td>2026-12-29</td></tr>
+<tr><td>Andritz Oy</td><td>Junior Data Analyst (m/f/d) For Market Strategy (part-time 20h/week)</td><td>Vienna +1</td><td>2026-12-30</td></tr>
+<tr><td>TEG</td><td>Finance Analyst</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>WA Government Jobs</td><td>Disability Compliance And Quality Assurance Officer</td><td>Fremantle</td><td>2026-12-30</td></tr>
+<tr><td>Bureau Veritas</td><td>Farm Assurance Auditors (bva) - Regional Northern Nsw</td><td>Sydney +8</td><td>2026-12-30</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist - Private Practice</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Opal HealthCare</td><td>Registered Nurse - Lansdowne Gardens On Wycombe</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Opal HealthCare</td><td>Registered Nurse - Narraweena Grove Care Community</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse (cancer Care) (hervey Bay)</td><td>Hervey Bay</td><td>2026-12-30</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse</td><td>Brisbane</td><td>2026-12-30</td></tr>
+<tr><td>Queensland Health</td><td>Registered Nurse Palliative Care</td><td>Central West Qld</td><td>2026-12-30</td></tr>
+<tr><td>Vitalis Healthcare at Home</td><td>Expression Of Interest – New Graduate Registered Nurse Program – 2027</td><td>Greater Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Catholic Healthcare</td><td>Registered Nurse - Lane Cove</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Catholic Healthcare</td><td>Support Worker - Western Sydney Area</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Catholic Healthcare</td><td>Support Worker - Home And Community Care</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Eastern Health</td><td>Registered Nurse</td><td>Angliss Hospital</td><td>2026-12-30</td></tr>
+<tr><td>Eastern Health</td><td>Critical Care Registered Nurse - Registered Nurse</td><td>Box Hill +2</td><td>2026-12-30</td></tr>
+<tr><td>Moran Health Care Group</td><td>Registered Nurse</td><td>Kellyville</td><td>2026-12-30</td></tr>
+<tr><td>Moran Health Care</td><td>Registered Nurse / Engadine</td><td>Engadine</td><td>2026-12-30</td></tr>
+<tr><td>Tasmanian State Service</td><td>Registered Nurse - Clinical Coach (524678)</td><td>South +1</td><td>2026-12-30</td></tr>
+<tr><td>Tasmanian State Service</td><td>Registered Undergraduate Student Of Nursing (ruson) (531190) - Multiple Positions</td><td>Hobart +2</td><td>2026-12-30</td></tr>
+<tr><td>cohealth</td><td>Janoak Residential Services - Personal Care Worker</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Registered Nurse (casual)</td><td>Brisbane</td><td>2026-12-30</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Registered Nurse</td><td>Maroochydore</td><td>2026-12-30</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Grade 1 Rotational Physiotherapist</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Sunrise Post Acute</td><td>Registered Nurse</td><td>Warrnambool</td><td>2026-12-30</td></tr>
+<tr><td>BlueCare</td><td>Registered Nurse</td><td>Dicky Beach</td><td>2026-12-30</td></tr>
+<tr><td>TLC Healthcare</td><td>Personal Care Worker</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Melbourne Health</td><td>Nurse Coordinator - Dementia Centre For Excellence</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Serco Asia Pacific</td><td>Registered Nurse</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Alfred Health</td><td>Critical Care Registered Nurse</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Northeast Health Wangaratta</td><td>Registered Nurse - Medical Imaging - Casual</td><td>Wangaratta</td><td>2026-12-30</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>Registered Nurse Rah Diagnostic</td><td>Adelaide</td><td>2026-12-30</td></tr>
+<tr><td>Central Adelaide Local Health Network</td><td>Registered Nurse - Rehabilitation In The Home (rith)</td><td>Adelaide Metro Western</td><td>2026-12-30</td></tr>
+<tr><td>Australian Unity</td><td>Home Care Support Worker / Parramatta And Inner West Sydney</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Transition To Specialty (perioperative)</td><td>Bathurst</td><td>2026-12-30</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Ward 3d - Port Macquarie Base Hospital</td><td>Port Macquarie +1</td><td>2026-12-30</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Instrument & Circulating - Permanent/temporary Full Time/part Time - The Sutherland Hospital</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse Icu (14 Month Contract)</td><td>Broken Hill</td><td>2026-12-30</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse Diabetes</td><td>Broken Hill</td><td>2026-12-30</td></tr>
+<tr><td>Art Series Hotel Group</td><td>Maintenance Assistant</td><td>Buccaneer Drive</td><td>2026-12-30</td></tr>
+<tr><td>South32 Ltd</td><td>Technician Electrical Instrument</td><td>Collie</td><td>2026-12-30</td></tr>
+<tr><td>Emmetts</td><td>Service Technician - Small Engine - Oakbank - Copy</td><td>Oakbank</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Newton</td><td>Newton</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Chullora</td><td>Chullora</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Roselands</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>Johnny Bigg</td><td>Johnny Bigg Merrylands Retail Assistant</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Jerrabomberra</td><td>Jerrabomberra</td><td>2026-12-30</td></tr>
+<tr><td>Luxottica Retail Australia Pty Ltd</td><td>Casual Retail Associate / Eyeq Cootamundra, Nsw</td><td>Cootamundra</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Kadina</td><td>Kadina</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Dalyellup</td><td>Dalyellup</td><td>2026-12-30</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Sales Associate - Chadstone</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>EssilorLuxottica SA</td><td>Full Time Retail Associate / Eyeq Young, Nsw</td><td>Young</td><td>2026-12-30</td></tr>
+<tr><td>EssilorLuxottica</td><td>Full Time Retail Associate / Ft / Eyeq Cootamundra, Nsw</td><td>Cootamundra</td><td>2026-12-30</td></tr>
+<tr><td>POP MART Global</td><td>Christmas Casual Sales Associate (indooroopilly)</td><td>Sydney</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Andergrove</td><td>Andergrove</td><td>2026-12-30</td></tr>
+<tr><td>Petbarn</td><td>Casual Sales Assistant - Petbarn Windsor</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Drewvale</td><td>Drewvale</td><td>2026-12-30</td></tr>
+<tr><td>Tarocash</td><td>Tarocash Retail Assistant - Sunshine Plaza,qld</td><td>Sunshine Plaza</td><td>2026-12-30</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Eden Rise</td><td>Melbourne</td><td>2026-12-30</td></tr>
+<tr><td>Workfast</td><td>Logistics Officer</td><td>Yatala</td><td>2026-12-30</td></tr>
+<tr><td>Fuse Recruitment</td><td>Logistics Officer</td><td>Wacol</td><td>2026-12-30</td></tr>
 </table>
