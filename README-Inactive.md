@@ -16456,4 +16456,25 @@
 <tr><td>Genpt</td><td>Customer Sales & Service - Repco Derwent Park - Casual</td><td>Derwent Park</td><td>2027-01-01</td></tr>
 <tr><td>Queensland University of Technology</td><td>School Executive Assistant</td><td>Gardens Point</td><td>2027-01-01</td></tr>
 <tr><td>Super Retail Group</td><td>Transport Services Coordinator…join One Of Australia And New Zealand's Largest Retailers</td><td>Brendale</td><td>2027-01-01</td></tr>
+<tr><td>Hyatt Hotels Corporation</td><td>Culinary Intern</td><td>Melbourne</td><td>2027-01-02</td></tr>
+<tr><td>AJG United Kingdom</td><td>Technical Specialist (claims) - Nsw Workers Compensation - 12 Month Max Term Contract</td><td>CBD +1</td><td>2027-01-02</td></tr>
+<tr><td>Allens</td><td>Graduate Accountant</td><td>Sydney</td><td>2027-01-02</td></tr>
+<tr><td>GrainCorp Ltd</td><td>Payroll Accounting & Compliance Officer - Sydney</td><td>Sydney</td><td>2027-01-02</td></tr>
+<tr><td>Neurosurgeon role (org unclear)</td><td>Accountant</td><td>Sydney</td><td>2027-01-02</td></tr>
+<tr><td>BDO Australia</td><td>Business Analyst - Digital Advisory</td><td>Sydney</td><td>2027-01-02</td></tr>
+<tr><td>Chubb</td><td>Business Continuity & Operational Risk Analyst</td><td>Sydney +1</td><td>2027-01-02</td></tr>
+<tr><td>Respect Group Limited</td><td>Registered Nurse</td><td>Jallarah Homes</td><td>2027-01-02</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Primary & Community Health</td><td>Narromine</td><td>2027-01-02</td></tr>
+<tr><td>NSW Health</td><td>Enrolled Nurse Acute General Surgical Unit</td><td>Hornsby +1</td><td>2027-01-02</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Crookwell District Hospital</td><td>Crookwell +1</td><td>2027-01-02</td></tr>
+<tr><td>NSW Health</td><td>Sustaining Nsw Families Child And Family Health Nurse - Goulburn</td><td>Queanbeyan</td><td>2027-01-02</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse - Oncology Unit - Goulburn Base Hospital</td><td>Goulburn +1</td><td>2027-01-02</td></tr>
+<tr><td>NSW Health</td><td>Registered Nurse -emergency Department, Westmead Hospital (permanent)</td><td>Westmead</td><td>2027-01-02</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist - Full Time / 1.5h From Melbourne Cbd / Visa Sponsorship</td><td>Melbourne</td><td>2027-01-02</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist - Women's Health & Strength/performance Rehab</td><td>Melbourne</td><td>2027-01-02</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist: Msk, Sports Physio And Clinical Rehab</td><td>Melbourne</td><td>2027-01-02</td></tr>
+<tr><td>Mediix</td><td>Physiotherapist: Msk, Injury Rehab And Strength & Conditioning</td><td>Melbourne</td><td>2027-01-02</td></tr>
+<tr><td>McDonald's Australia</td><td>Maintenance</td><td>Leongatha</td><td>2027-01-02</td></tr>
+<tr><td>ALDI STORES LIMITED</td><td>Retail Assistant - Bargara</td><td>Bargara</td><td>2027-01-02</td></tr>
+<tr><td>St John of God Health Care</td><td>Administrative Assistant (engineering)</td><td>Geraldton</td><td>2027-01-02</td></tr>
 </table>
